@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+## INEGI fácil
+* _Link:_ [[http://inegifacil.com/]]
+* _Description:_ INEGI fácil access to the National Institute of Statistics and Geography (of Mexico) web service, and displays the data in tabular or graphic mode. Also, for the WMS, uses Google Maps to render the cartographic data from the same institute.
+![INEGIfacil](http://elcoruco.com/inegi-facil.png)
+
 ## Glip
 * _Link:_ [[https://glip.com/]]
 * _Description:_ Glip is free modern business messaging with built-in productivity. Schedule and have meetings with HD video for up to 25 at a time. Share files with automatic versioning and beautiful full screen image annotations. Assign tasks with team projects that keep conversations and work activity in sync and in context. Enjoy fully searchable workflow that integrates with the software you already love.
