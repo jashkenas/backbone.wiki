@@ -99,7 +99,6 @@
 * Source: [[https://github.com/cri5ti/html5-bomberman]]
 
 ### Very simple backbone site example
-* Demo: [[http://beyondtheclouds.net/Projects/backboneapp]]
 * Source: [[https://github.com/L0stSoul/Training/tree/master/Backboneapp]]
 
 ### Articulated Vertebrae - very very simple backbone examples.  Minimalist, requires no other plugins, languages or modules
