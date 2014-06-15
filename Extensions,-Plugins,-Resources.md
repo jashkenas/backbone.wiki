@@ -106,6 +106,12 @@ Nest Models and Collections within Models and Collections.
 
 * [[http://revelytix.github.io/backbone-nestify/]]
 
+### Backbone.Linear
+
+Easiest way to work with your Backbone.Model nested array-object attributes. 
+
+* [[http://github.com/darrrk/backbone.linear]]
+
 ### Backbone.trackit
 
 A small plugin that manages model changes that accrue between saves, giving a Model the ability to undo previous changes, trigger events when there are unsaved changes, and opt in to before unload route handling.
