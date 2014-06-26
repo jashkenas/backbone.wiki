@@ -847,6 +847,10 @@ A simple way to listen to global triggers in Backbone.js applications.
 Pub/sub for Backbone that allows you to listen for events from any object that triggers it. It automatically passes the triggering object to the listener.
 * Source: [[https://github.com/apearce/Backbone.listenFor]]
 
+### Backbone-resolve
+Backbone-resolve extends the Backbone.Events object with a method resolve that defines a permanent event. Any listener added to a resolved event is getting automatically called, like if the event was triggered in that same instant.
+* Source: [[https://github.com/arqex/backbone-resolve]]
+
 Widgets
 -------
 
