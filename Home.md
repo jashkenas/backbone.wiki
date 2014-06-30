@@ -8,3 +8,5 @@
 * [[Extensions, Plugins, Resources]]
 * [[Contributing to Backbone]]
 * [Backbone on Hacker Notes](http://hackernotes.org/documentcloud/backbone)
+
+--
