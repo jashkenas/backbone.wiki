@@ -851,6 +851,10 @@ Pub/sub for Backbone that allows you to listen for events from any object that t
 Backbone-resolve extends the Backbone.Events object with a method resolve that defines a permanent event. Any listener added to a resolved event is getting automatically called, like if the event was triggered in that same instant.
 * Source: [[https://github.com/arqex/backbone-resolve]]
 
+### Backbone.Listener
+A simple plugin that adds a new object type for easily binding to events trigged on the Backbone object similar to how you can bind to DOM events with ```Backbone.View```.
+* Source: [[https://github.com/aweber/backbone.listener]]
+
 Widgets
 -------
 
