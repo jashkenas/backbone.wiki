@@ -896,6 +896,10 @@ Backbone.Modal.js removes boilerplate code and adds default behaviors and intera
 Routing
 -------
 
+### Backbone.Manager
+State-Based Routing/Control Manager for Backbone
+* [[https://github.com/novu/backbone.manager]]
+
 ### jQuery Mobile Routing
 * [[https://github.com/azicchetti/jquerymobile-router]] - a replacement for Backbone's routing, which is compatible with jQuery Mobile
 
