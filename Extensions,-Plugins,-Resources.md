@@ -488,6 +488,12 @@ A mini Backbone.js plugin to declare and set options on views.
 * Optionally supply default values for options, and declare required options as such.
 * https://github.com/rotundasoftware/backbone.viewOptions
 
+### Backbone.ViewCache
+
+Maintains a simple cache of Backbone views based on the view’s route fragment. Retains the view’s scroll position by default (useful when re-inserting view elements into the DOM). Cache expiry can be set globally and per view instance.
+
+* https://github.com/ingmarh/backbone.viewcache
+
 ### Backbone.Ligaments
 
 Declarative two-way data binding for Backbone models and views on autopilot.
