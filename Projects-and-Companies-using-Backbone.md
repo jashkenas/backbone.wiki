@@ -1020,3 +1020,17 @@ offline webApp for text editing.
 * _Link:_ [[http://runbanner.com/creator]]
 * _Description:_ runbanner is an online service for creating effective HTML5 banners fast and easy. The variety of text/image effects that our tool offers allows you to create attention grabbing web banners that run on all platforms (mobile and desktop browsers).
 ![runbanner Creator screenshot](http://runbanner.com/images/screenshot.png)
+
+## saü sözlük
+* _Link:_ [[http://sausozluk.net]] 
+* _Description:_ <a href="http://twitter.com/frknbasaran">Furkan Başaran</a> created
+        <a href="http://sausozluk.net">saü sözlük</a>, a collaborative dictionary like a
+        <a href="http://eksisozluk.com">ekşi sözlük</a>.
+        Backbone models help organize the code and routers help
+        <a href="http://sausozluk.net/#/ara/backbone">Single-Page Application architecture</a>,
+        and the views are rendered with
+        <a href="http://underscorejs.org/">underscore.js</a>.
+        saü sözlük is written in <a href="http://nodejs.org/">node.js</a> with
+        <a href="http://expressjs.com/">express</a> and <a href="http://socket.io/">Socket.IO</a>
+        on the backend, and <a href="http://designmodo.github.io/Flat-UI/">Flat UI</a> on the frontend.
+![saü sözlük](http://s27.postimg.org/jap1cb3g3/sausozluk.png)
