@@ -104,6 +104,10 @@
 ### Articulated Vertebrae - very very simple backbone examples.  Minimalist, requires no other plugins, languages or modules
 * Source: [[https://github.com/allan-bonadio/bbexamples]]
 
+### Backbone Contact Manager by Pradeep Saran - Using RequireJS and Localstorage
+* Demo: [[http://devsaran.github.io/contact-manager-backbone/]]
+* Source: [[https://github.com/devsaran/contact-manager-backbone]]
+
 ### Backbone.sync Examples
 * Backbone.sync + localStorage : one key -> one model
  * Source : [[https://github.com/mbrio/ossicle/blob/master/js/backbone.sync/backbone-sync-localstorage.js]]
