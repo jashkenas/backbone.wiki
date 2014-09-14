@@ -105,6 +105,7 @@
 * Source: [[https://github.com/allan-bonadio/bbexamples]]
 
 ### Backbone Contact Manager by Pradeep Saran - Using RequireJS and Localstorage
+Features of this app are client side data storage (localstorage), form validations, search functionality, using RequireJS, page transitions and clean code. 
 * Demo: [[http://devsaran.github.io/contact-manager-backbone/]]
 * Source: [[https://github.com/devsaran/contact-manager-backbone]]
 
