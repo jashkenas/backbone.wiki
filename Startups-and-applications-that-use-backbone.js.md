@@ -9,3 +9,4 @@
 * [Ispikit](http://www.ispikit.com) - A web application to help English learners train and assess their pronunciation online.The app is architectured on backbone.js with [twitter bootstrap](http://twitter.github.com/bootstrap/)'s UI components for the views.
 * [JSLogger](http://jslogger.com) - Log Javascript errors and events in the cloud.
 * [Echoes Media Center](http://echotu.be) - Echoes is the "Pinterest" of youtube's videos. It aims to bring a better, common media player UI & UX for listening & watching youtube videos.
+* [Littleboat](http://www.littleboat.co) - Discover and share fascinating content for your kids.
