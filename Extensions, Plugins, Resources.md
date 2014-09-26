@@ -1145,3 +1145,8 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 * Simple sort plugin that enables to sort by different order types: alpha, numeric, date, etc.
 * It enables Ascending and Descending (reverse) ordering.
 * [[https://github.com/homeslicesolutions/backbone-collection-sorting/]]
+
+### Backbone.MQ
+* Backbone plugin to detect and listen to media queries.
+* Useful for defining and responding to breakpoints.
+* Source: [[https://github.com/jacobbuck/backbone.mq]]
