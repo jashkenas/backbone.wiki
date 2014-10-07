@@ -2,7 +2,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Tag Pad
 * _Link:_ [[http://www.amazon.com/Justin-Dobbs-Tag-Pad/dp/B00N67K95A/ref=sr_1_1?s=mobile-apps&ie=UTF8&qid=1412277432&sr=1-1]]
-* _Description:_ An app for taking notes and tagging them.
+* _Description:_ An app for taking notes and tagging them. Published as an HTML5 Packaged App for the Amazon Appstore. Uses the local storage adaptor to make it a 100% offline app.
 
 
 ## Cloud9Trader
