@@ -789,6 +789,12 @@ A rapid, bottom-up approach to developing Backbone views:
 
 Documentation and Examples : [http://smelnikov.github.io/kettle/](http://smelnikov.github.io/kettle/)
 
+### backbone-dom-view
+
+View class that allows selectors to be bound to helper methods using a shorthand notation that supports binding model fields, view events and collection views with subviews. It has RequireJS support, tests, examples and documentation.
+
+[[https://github.com/redexp/backbone-dom-view]]
+
 ### Backbone.Hotkeys
 
 * Map key events in Backbone views the same as you would normal events
