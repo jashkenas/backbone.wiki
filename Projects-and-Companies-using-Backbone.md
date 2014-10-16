@@ -1044,3 +1044,16 @@ offline webApp for text editing.
         <a href="http://expressjs.com/">express</a> and <a href="http://socket.io/">Socket.IO</a>
         on the backend, and <a href="http://designmodo.github.io/Flat-UI/">Flat UI</a> on the frontend.
 ![saü sözlük](http://s27.postimg.org/jap1cb3g3/sausozluk.png)
+
+## Mailcover
+* _Link:_ [[https://mailcover.com/en/]]
+* _Description:_ Mailcover is a unique service which allow its users to identify and get rid of unwanted, idle email addresses.
+* _Other Technologies Used:_
+   * Frontend
+     * Backbone
+     * Backbone.stickit
+     * Backbone.layoutmanager
+     * RequireJS
+   * Backend
+     * Phalcon & Zephyr
+![runbanner Creator screenshot](https://github.com/Mailcover/media-kit/blob/master/mailcover-index-page.jpg)
