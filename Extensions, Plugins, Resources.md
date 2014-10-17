@@ -70,7 +70,8 @@ Model
 
 ### Backbone.NestedTypes
 
-* Backbone.js extension adding native properties for models, defaults' type annotations, nested models and collections.
+* NestedTypes is the type system for JavaScript, implemented on top of Backbone. It solve common architectural problems of Backbone applications, providing simple yet powerful tools to deal with complex nested data structures.
+* Attribute type annotations, nested models and collections, 'change' event bubbling, one-to-many and many-to-many relations, native properties for models attributes, computed properties, run-time type checks, and more.
 * [[http://volicon.github.io/backbone.nestedTypes/]]
 
 ### Backbone.ModelMorph
