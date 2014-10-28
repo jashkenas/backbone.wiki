@@ -3,7 +3,7 @@
 ### Todo App
 * Story of the demo (not a tutorial): [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
 * Demo: [[http://localtodos.com/]]
-* Source: [[https://github.com/jeromegn/localtodos]]
+* Source: [[https://github.com/jeromegn/backbone.localstorage]]
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 * TodoMVC app: [[http://todomvc.com/architecture-examples/backbone/]]
