@@ -29,3 +29,7 @@ _.each(view.$('.title'), function(el) {
   el.classList.add('active');
 });
 ```
+
+With a different DOM library:
+-----------------------------
+Set the `Backbone.$` property to support Ender, Zepto or your favorite DOM library.
