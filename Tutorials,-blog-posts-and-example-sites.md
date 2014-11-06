@@ -7,7 +7,7 @@
 * Source (annotated): [[http://documentcloud.github.com/backbone/docs/todos.html]]
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
 * TodoMVC app: [[http://todomvc.com/examples/backbone/]]
-* TodoMVC app source: [[https://github.com/addyosmani/todomvc/tree/gh-pages/architecture-examples/backbone]]
+* TodoMVC app source: [[https://github.com/tastejs/todomvc/tree/gh-pages/examples/backbone]]
 
 ### Strut - An ImpressJS GUI by Matt Crinklaw
 * Demo: [[http://tantaman.github.com/Strut/dist/index.html]]
