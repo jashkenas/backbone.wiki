@@ -256,6 +256,15 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * Adds ajax event events to model/collections which provides event-based request lifecycle bindings.
 * [[https://github.com/jhudson8/backbone-async-event]]
 
+### Backbone.IntactModel
+
+Strictly typed Backbone model for separating server attributes from states and session data.
+
+* Properties not declared on beforehand are storred as session attributes
+* Derived attributes, computed using `get`
+* Utility methods such as `isComplete` and `compile`
+* [[https://github.com/daytona/backbone.intactmodel]]
+
 Storage
 -------
 
