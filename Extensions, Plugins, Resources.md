@@ -811,6 +811,11 @@ View class that allows selectors to be bound to helper methods using a shorthand
 * Auto-unbind on view cleanup
 * [https://github.com/rpocklin/backbone-hotkeys](https://github.com/rpocklin/backbone-hotkeys)
 
+### Backbone.AsyncAutocomplete
+
+Autocomplete with thorough accessibility support and keyboard navigation. Asynchronously fetches models which to filter. Also exposes all its subviews, methods and settings.
+* [[https://github.com/daytona/backbone.asyncautocomplete]]
+
 Controllers
 ----
 
