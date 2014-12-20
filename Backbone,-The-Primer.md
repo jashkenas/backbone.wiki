@@ -522,9 +522,12 @@ kermit.fetch().then(function() {
 });
 ```
 
-	// Resulting HTML string:
-	<p><a href="/muppets/1">Kermit</a></p>
-	<p>Job: <i>being green</i></p>
+Resulting HTML string:
+
+```html
+<p><a href="/muppets/1">Kermit</a></p>
+<p>Job: <i>being green</i></p>
+```
 
 In the above example, a `KermitModel` is created and fetched, and then rendered to HTML after its data is loaded. To generate HTML markup, we simply invoke the template function and pass in a data source. The process is pretty straight-forward until we get to that mysterious `toJSON` call. What's that?
 
@@ -579,7 +582,7 @@ Next up, a view must capture user input events--whether that's an element click,
 
 ```html
 <div id="kermit-view">
-  <label>Name:</label> <input type="text" name="name" class="name">
+  <label>Name: <input type="text" name="name" class="name"></label>
   <button class="save">Save</button>
 </div>
 
