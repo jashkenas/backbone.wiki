@@ -5,7 +5,7 @@ The core of Backbone provides a comprehensive RESTful service package. This prim
 
 ## What's In The Box?
 
-The first thing to familiarize with are the basic components provided by Backbone. There are three foundation components that make up Backbone applications:
+The first thing to familiarize with are the basic components provided by Backbone. We'll focus on the following foundation components that make up Backbone applications:
 
 - ### Backbone.Model
 Models store application data, and sync with REST services. A model may predefine its default attributes, and will emit events when any of its managed data attributes change.
@@ -19,11 +19,11 @@ A view connects a model to its visual representation in the HTML Document Object
 - ### Bonus... Underscore!
 Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package!
 
-While Backbone does include additional useful features, we'll be focusing on these core components in this primer.
+While Backbone does include additional useful features (such as Backbone.Router), we'll just focus on these core components here in this primer.
 
 ## Got REST Services?
 
-For this primer, let's assume the following RESTful Muppets data service exists:
+For this primer, let's assume the following RESTful Muppets data service is available:
 
 - `GET /muppets/`  
 
