@@ -274,18 +274,18 @@ kermit.save('occupation', 'being awesome', {patch: true});
 
 ## Binding Events
 
-Backbone also provides a best-of-class Events framework. The major differentiator of Backbone Events is the support for *context passing*, or, specifying what `this` refers to when an event handler is triggered:
+Backbone also provides a robust Events framework, based upon the [observer pattern](http://en.wikipedia.org/wiki/Observer_pattern). A major benefit of Backbone Events is their support for *context passing*, or, specifying what `this` refers to when an event handler is triggered:
 
 	target.on(event, handler, context)
 	target.off(event, handler, context)
 	target.trigger(event)
 
-The other key feature of the Backbone Events framework are the inversion-of-control event binders:
+Other key features of the Backbone Events framework include the inversion-of-control event binders:
 
 	this.listenTo(target, event, handler)
 	this.stopListening()
 
-These reverse event binders make life easier by quickly releasing all of an object's bound events, thus aiding memory management. As a general rule, objects with a shorter lifespan should listen to objects with a longer lifespan, and clean up their own event references when deprecated.
+These reversed event binders allow a listening object to track its own event bindings, thus allowing the listening object to quickly release itself from all connections. As a general rule of memory management, objects with a shorter lifespan should listen to objects with a longer lifespan, and handle cleaning up their own event references when deprecated.
 
 ### Model & Collection Events
 
