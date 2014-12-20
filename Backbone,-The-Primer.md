@@ -630,14 +630,8 @@ Finally, we'll include our application's JavaScript as an external script. We ca
 
   <div class="muppet-create">
     <b>Add a Muppet</b>
-    <fieldset>
-      <label for="muppet-name">Name:</label>
-      <input id="muppet-name" type="text">
-    </fieldset>
-    <fieldset>
-      <label for="muppet-job">Job:</label>
-      <input id="muppet-job" type="text">
-    </fieldset>
+    <label>Name: <input id="muppet-name" type="text"></label>
+    <label>Job: <input id="muppet-job" type="text"></label>
     <button class="create">Create Muppet!</button>
   </div>
 </div>
