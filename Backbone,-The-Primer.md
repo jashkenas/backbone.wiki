@@ -11,7 +11,7 @@ The first thing to familiarize with are the basic components provided by Backbon
 Models store application data, and sync with REST services. A model may predefine its default attributes, and will emit events when any of its managed data attributes change.
 
 - ### Backbone.Collection
-Collections manage a list of models, and sync with REST services. A collection provides basic search methods for querying its managed models, and emits events when the composition of its models change.
+Collections manage a set of models, and sync with REST services. A collection provides basic search methods for querying its managed models, and emits events when the composition of its models change.
 
 - ### Backbone.View
 A view connects a model to its visual representation in the HTML Document Object Model (or, the "DOM"). Views render their associated model's data into the DOM, and capture user input from the DOM to send back into the model.
@@ -300,7 +300,7 @@ kermit.on('change', function() {
 Commonly tracked **Model** events include:
 
 - `"change"`: triggered when the value of any model attribute changes.
-- `"change:[attribute]"`: triggered when the value of the named *attribute* changes.
+- `"change:<attribute>"`: triggered when the value of the named *attribute* changes.
 - `sync`: called when the model completes a data exchange with the API.
 
 Commonly tracked **Collection** events include:
@@ -309,7 +309,7 @@ Commonly tracked **Collection** events include:
 - `"remove"`: triggered when a model is removed from the collection.
 - `"reset"`: triggered when the collection is purged with a hard reset.
 - `"sync"`: triggered when the collection completes a data exchange with the API.
-- `[model event]`: all child model events are proxied by their parent collection.
+- `<model event>`: the events of all models are proxied by their parent collection.
 
 Review Backbone's [catalog of built-in events](http://backbonejs.org/#Events-catalog) for all available event triggers.
 
