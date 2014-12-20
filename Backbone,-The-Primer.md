@@ -297,13 +297,13 @@ kermit.on('change', function() {
 }, this);
 ```
 
-Commonly tracked Model events include:
+Commonly tracked **Model** events include:
 
 - `"change"`: triggered when the value of any model attribute changes.
 - `"change:[attribute]"`: triggered when the value of the named *attribute* changes.
 - `sync`: called when the model completes a data exchange with the API.
 
-Commonly tracked Collection events include:
+Commonly tracked **Collection** events include:
 
 - `"add"`: triggered when a model is added to the collection.
 - `"remove"`: triggered when a model is removed from the collection.
