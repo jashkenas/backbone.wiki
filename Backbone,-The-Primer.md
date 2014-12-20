@@ -25,62 +25,70 @@ While Backbone does include additional useful features, we'll be focusing on the
 
 For this primer, let's assume the following RESTful Muppets data service exists:
 
-`GET /muppets/`  
+- `GET /muppets/`  
+
 Gets a list of all Muppets within the application. Returns an array of all Muppet models (with some additional meta data):
 
-	{
-		"total": 2,
-		"page": 1,
-		"perPage": 10,
-		"muppets": [
-		  {
-		    "id": 1,
-		    "name": "Kermit",
-		    "occupation": "being green"
-		  },
-		  {
-		    "id": 2,
-		    "name": "Gonzo",
-		    "occupation": "plumber"
-		  }
-		]
-	}
+```json
+{
+  "total": 2,
+  "page": 1,
+  "perPage": 10,
+  "muppets": [
+    {
+      "id": 1,
+      "name": "Kermit",
+      "occupation": "being green"
+    },
+    {
+      "id": 2,
+      "name": "Gonzo",
+      "occupation": "plumber"
+    }
+  ]
+}
+```
 
-`POST /muppets/`  
+- `POST /muppets/`  
+
 Creates a new Muppet model based on the posted data. Returns the newly created model:
 
-	{
-	  "id": 3,
-	  "name": "Animal",
-	  "occupation": "drummer"
-	}
+```json
+{
+  "id": 3,
+  "name": "Animal",
+  "occupation": "drummer"
+}
+```
 
+- `GET /muppets/:id`  
+- `PUT /muppets/:id`  
+- `DEL /muppets/:id`  
 
-`GET /muppets/:id`  
-`PUT /muppets/:id`  
-`DEL /muppets/:id`  
 Gets, modifies, and/or deletes a specific user model. All actions return the requested/modified model:
 
-	{
-	  "id": 1,
-	  "name": "Kermit",
-	  "occupation": "being green"
-	}
-
+```json
+{
+  "id": 1,
+  "name": "Kermit",
+  "occupation": "being green"
+}
+```
 
 ## Using Models
 
 First, let's build a single model that manages data for Kermit. We know that Kermit's REST endpoint is `"/muppets/1"` (ie: `/muppets/:id`, and Kermit's id is "1"). Configured as a Backbone model, Kermit looks like this:
 
-	var KermitModel = Backbone.Model.extend({
-	  url: '/muppets/1',
-	  defaults: {
-	    id: null,
-	    name: null,
-	    occupation: null
-	  }
-	});
-
+```javascript
+var KermitModel = Backbone.Model.extend({
+  url: '/muppets/1',
+  defaults: {
+    id: null,
+    name: null,
+    occupation: null
+  }
+});
+```
 Kermit's model does two things:
 
 - It defines a RESTful URL for his model to sync with, and…
@@ -88,14 +96,16 @@ Kermit's model does two things:
 
 However, what IS that `KermitModel` object? When you extend a Backbone component, **you always get back a *constructor function***. That means we need to create an instance of the model before using it:
 
-	var kermit = new KermitModel();
-	
-	kermit.fetch().then(function() {
-	  kermit.get('name'); // >> "Kermit"
-	  kermit.get('occupation'); // >> "being green"
-	  kermit.set('occupation', 'muppet leader');
-	  kermit.save();
-	});
+```javascript
+var kermit = new KermitModel();
+
+kermit.fetch().then(function() {
+  kermit.get('name'); // >> "Kermit"
+  kermit.get('occupation'); // >> "being green"
+  kermit.set('occupation', 'muppet ringleader');
+  kermit.save();
+});
+```
 
 After creating a new instance of our Kermit model, we call `fetch` to have it load data from its REST endpoint. Calling `fetch` returns a promise object, onto which we can chain success and error callbacks. In the above example, we perform some basic actions on our model after loading it. Commonly used Model methods include:
 
@@ -109,76 +119,86 @@ After creating a new instance of our Kermit model, we call `fetch` to have it lo
 
 Collections handle the loading and management of a list of models. We must first define a Model class for the list's items, and then attach that model class to a managing collection:
 
-	var MuppetModel = Backbone.Model.extend({
-		defaults: {
-			id: null,
-			name: null,
-			occupation: null
-		}
-	});
-	
-	var MuppetCollection = Backbone.Collection.extend({
-		url: '/muppets'
-		model: MuppetModel
-	});
+```javascript
+var MuppetModel = Backbone.Model.extend({
+  defaults: {
+    id: null,
+    name: null,
+    occupation: null
+  }
+});
+  
+var MuppetCollection = Backbone.Collection.extend({
+  url: '/muppets'
+  model: MuppetModel
+});
+```
 
 In the above example, `MuppetsCollection` will load data from the `"/muppets"` list endpoint. It will then construct the loaded data into a list of `MuppetModel` instances.
 
 To load our collection of Muppet models, we build a collection instance and then call `fetch`:
 
-	var muppets = new MuppetCollection();
-	
-	muppets.fetch().then(function() {
-		console.log(muppets.length); // >> length: 1
-	});
+```javascript
+var muppets = new MuppetCollection();
+
+muppets.fetch().then(function() {
+  console.log(muppets.length); // >> length: 1
+});
+```
 
 Easy, right? However, there's a problem here: our collection only created a single model. We were *supposed* to get back a list of two items. Let's review again what the `GET /muppets/` service returns…
 
-	{
-		"total": 2,
-		"page": 1,
-		"perPage": 10,
-		"muppets": [
-		  {
-		    "id": 1,
-		    "name": "Kermit",
-		    "occupation": "being green"
-		  },
-		  {
-		    "id": 2,
-		    "name": "Gonzo",
-		    "occupation": "plumber"
-		  }
-		]
-	}
+```json
+{
+  "total": 2,
+  "page": 1,
+  "perPage": 10,
+  "muppets": [
+    {
+      "id": 1,
+      "name": "Kermit",
+      "occupation": "being green"
+    },
+    {
+      "id": 2,
+      "name": "Gonzo",
+      "occupation": "plumber"
+    }
+  ]
+}
+```
 	
 We can see that this list data does indeed contain two records, however our collection only created one model instance. Why? The reason is because Collections are derived from Arrays, while Models are derived from Objects. In this case, our root data structure is an *Object* (not an Array), so our collection tried to parse the returned data directly into a model.
 
 What we really want is for our collection to populate its list from the `"muppets"` array property of the returned data object. To address this, we simply add a `parse` method onto our collection:
 
-	var MuppetCollection = Backbone.Collection.extend({
-		url: '/muppets'
-		model: MuppetModel,
-		
-		parse: function(data) {
-			return data.muppets;
-		}
-	});
+```javascript
+var MuppetCollection = Backbone.Collection.extend({
+  url: '/muppets'
+  model: MuppetModel,
+  
+  parse: function(data) {
+    return data.muppets;
+  }
+});
+```
 
 A Collection's `parse` method receives raw data loaded from REST services, and may return a specific portion of that data to be loaded into the collection. In Backbone, both Models and Collections support the definition of a `parse` method. Using `parse` is very useful for reconciling minor differences between your API design and your front-end application architecture (which often times won't map one-to-one, and that's okay!).
 
 With the `parse` method in place, the following now happens upon fetching the collection:
 
-	var muppets = new MuppetCollection();
-	
-	muppets.fetch().then(function() {
-		console.log(muppets.length); // >> length: 2
-	});
-	
-	muppets.get(1); // >> Returns the "Kermit" model, by id reference
-	muppets.get(2); // >> Returns the "Gonzo" model, by id reference
-	muppets.at(0); // >> Returns the "Kermit" model, by index
-	muppets.findWhere({name: 'Gonzo'}); // >> returns the "Gonzo" model
+```javascript
+var muppets = new MuppetCollection();
+
+muppets.fetch().then(function() {
+  console.log(muppets.length); // >> length: 2
+});
+
+muppets.get(1); // >> Returns the "Kermit" model, by id reference
+muppets.get(2); // >> Returns the "Gonzo" model, by id reference
+muppets.at(0); // >> Returns the "Kermit" model, by index
+muppets.findWhere({name: 'Gonzo'}); // >> returns the "Gonzo" model
+```
 	
 Success! The returned list of Muppets were parsed as expected into a collection of `MuppetModel` instances, and the Collection provided some basic methods for querying them. Commonly used Collection methods include:
 
@@ -194,52 +214,63 @@ Success! The returned list of Muppets were parsed as expected into a collection 
 
 Create, Read, Update, and Destroy are the four major data interactions that an application must manage. Backbone Models and Collections work closely together to delegate these roles. In fact, the relationship of Models and Collections (not so coincidentally) mirrors the design of a RESTful API. To review:
 
-	var MuppetModel = Backbone.Model.extend({
-	    defaults: {
-	        id: null,
-	        name: null,
-	        occupation: null
-	    }
-	});
-	
-	var MuppetCollection = Backbone.Collection.extend({
-	    url: '/muppets'
-	    model: MuppetModel
-	});
+```javascript
+var MuppetModel = Backbone.Model.extend({
+  defaults: {
+    id: null,
+    name: null,
+    occupation: null
+  }
+});
 
-Notice above that the model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"[collection.url]/[model.id]"`. This means that after fetching the collection, our Kermit model (with an id of "1") will automatically be configured to sync with a url of `"/muppets/1"`.
+var MuppetCollection = Backbone.Collection.extend({
+  url: '/muppets'
+  model: MuppetModel
+});
+```
+
+Notice above that the model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"<collection.url>/<model.id>"`. This means that after fetching the collection, our Kermit model (with an id of "1") will automatically be configured to sync with a url of `"/muppets/1"`.
 
 ### Create
 
 Use `Collection.create` to `POST` new data to a list endpoint. The API should return complete data for the new database record, including its assigned id. The new model is created immediately within the front-end collection.
 
-	muppetsList.create({name: 'Piggy', occupation: 'fashionista'});
+```javascript
+muppetsList.create({name: 'Piggy', occupation: 'fashionista'});
+```
 
 ### Read
 
 Use `Collection.fetch` or `Model.fetch` to load data via `GET`. For models, you'll generally only need to call `fetch` for models without a parent collection.
 
-	kermit.fetch();
-	muppetsList.fetch();
+```javascript
+kermit.fetch();
+muppetsList.fetch();
+```
 
 ### Update
 
 Use `Model.save` to `PUT` updated data for a model. The model's complete data is sent to the API.
 
-	kermit.save('occupation', 'being awesome');
+```javascript
+kermit.save('occupation', 'being awesome');
+```
 
 ### Destroy
 
 Use `Model.destroy` to `DELETE` a model instance. The model will remove itself from any parent collection, and issue a `DELETE` request to the API.
 
-	kermit.destroy();
+```javascript
+kermit.destroy();
+```
 
 ### Patch
 
-Some API designs may also support using the `PATCH` method to perform partial model updates (where only modified data attributes are sent to the API). This design is less common, however can be achieved in Backbone by calling `Model.save` and passing a `{patch: true}` option.
+Some API designs may also support using the `PATCH` method to perform partial model updates (where only modified data attributes are sent to the API). This can be achieved in Backbone by calling `Model.save` and passing a `{patch: true}` option.
 
-	kermit.save('occupation', 'being awesome', {patch: true});
-
+```javascript
+kermit.save('occupation', 'being awesome', {patch: true});
+```
 
 ## Binding Events
 
@@ -260,9 +291,11 @@ These reverse event binders make life easier by quickly releasing all of an obje
 
 You may bind event handlers onto any model or collection (optionally passing in a handler context):
 
-	kermit.on('change', function() {
-		// do stuff...
-	}, this);
+```javascript
+kermit.on('change', function() {
+  // do stuff...
+}, this);
+```
 
 Commonly tracked Model events include:
 
@@ -288,22 +321,26 @@ Views create linkage between data sources (Models and Collections) and display e
 
 All Backbone views are attached to a *container element*, or an HTML document element into which all nested display and behavior is allocated. A common approach is to bind major views onto predefined elements within the HTML Document Object Model (henceforth referred to as the "DOM"). For example:
 
-	<ul id="muppets-list"></ul>
-	
-	<script>
-	var MuppetsListView = Backbone.View.extend({
-		el: '#muppets-list'
-	});
-	</script>
+```html
+<ul id="muppets-list"></ul>
+
+<script>
+var MuppetsListView = Backbone.View.extend({
+  el: '#muppets-list'
+});
+</script>
+```
 
 In the above example, a Backbone view class is configured to reference `"#muppets-list"` as its target `el`, or *element*. This element reference is a *selector string* that gets resolved into a DOM element reference.
 
 Another common workflow is to have Backbone views create their own container elements. To do this, simply provide a `tagName` and an optional `className` for the created element:
 
-	var MuppetsListItemView = Backbone.View.extend({
-		tagName: 'li',
-		className: 'muppet'
-	});
+```javascript
+var MuppetsListItemView = Backbone.View.extend({
+  tagName: 'li',
+  className: 'muppet'
+});
+```
 	
 These two container element patterns (*selecting* and *creating*) are commonly used together. For example, a collection may attach itself to a selected DOM element, and then create elements for each item in the collection.
 
