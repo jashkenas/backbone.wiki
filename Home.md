@@ -2,6 +2,7 @@
 
 ##  Resources
 * Homepage - [[http://documentcloud.github.com/backbone/]]
+* [[Backbone, The Primer]]
 * [[Projects and Companies using Backbone]]
 * [[Tutorials, blog posts and example sites]]
 * [[Development Tools]]
