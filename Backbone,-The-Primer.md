@@ -16,7 +16,7 @@ Collections manage a list of models, and sync with REST services. A collection p
 - ### Backbone.View
 A view connects a model to its visual representation in the HTML Document Object Model (or, the "DOM"). Views render their associated model's data into the DOM, and capture user input from the DOM to send back into the model.
 
-- ### Bonus… Underscore!
+- ### Bonus... Underscore!
 Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package!
 
 While Backbone does include additional useful features, we'll be focusing on these core components in this primer.
@@ -91,7 +91,7 @@ var KermitModel = Backbone.Model.extend({
 ```
 Kermit's model does two things:
 
-- It defines a RESTful URL for his model to sync with, and…
+- It defines a RESTful URL for his model to sync with, and...
 - It defines default attributes for his model. Default attributes are useful for representing API data composition within your front-end code. Also, these defaults guarantee that your model is always fully formed, even before loading its data from the server.
 
 However, what IS that `KermitModel` object? When you extend a Backbone component, **you always get back a *constructor function***. That means we need to create an instance of the model before using it:
@@ -129,7 +129,7 @@ var MuppetModel = Backbone.Model.extend({
 });
   
 var MuppetCollection = Backbone.Collection.extend({
-  url: '/muppets'
+  url: '/muppets',
   model: MuppetModel
 });
 ```
@@ -146,7 +146,7 @@ muppets.fetch().then(function() {
 });
 ```
 
-Easy, right? However, there's a problem here: our collection only created a single model. We were *supposed* to get back a list of two items. Let's review again what the `GET /muppets/` service returns…
+Easy, right? However, there's a problem here: our collection only created a single model. We were *supposed* to get back a list of two items. Let's review again what the `GET /muppets/` service returns...
 
 ```json
 {
@@ -174,7 +174,7 @@ What we really want is for our collection to populate its list from the `"muppet
 
 ```javascript
 var MuppetCollection = Backbone.Collection.extend({
-  url: '/muppets'
+  url: '/muppets',
   model: MuppetModel,
   
   parse: function(data) {
@@ -224,7 +224,7 @@ var MuppetModel = Backbone.Model.extend({
 });
 
 var MuppetCollection = Backbone.Collection.extend({
-  url: '/muppets'
+  url: '/muppets',
   model: MuppetModel
 });
 ```
@@ -346,75 +346,85 @@ These two container element patterns (*selecting* and *creating*) are commonly u
 
 Once a view class is defined, we'll next need to instance it:
 
-	var MuppetsListView = Backbone.View.extend({
-		el: '#muppets-list'
-	});
-	
-	// Create a new view instance:
-	var muppetsList = new MuppetsListView();
-	
-	// Append content into the view's container element:
-	muppetsList.$el.append('<li>Hello World</li>');
+```javascript
+var MuppetsListView = Backbone.View.extend({
+  el: '#muppets-list'
+});
+
+// Create a new view instance:
+var muppetsList = new MuppetsListView();
+
+// Append content into the view's container element:
+muppetsList.$el.append('<li>Hello World</li>');
+```
 	
 When a view is instanced, Backbone will configure an `$el` property for us––this is a jQuery object wrapping the view's attached container element. This reference provides a convenient way to work with the container element using the jQuery API.
 
 Backbone also encourages efficient DOM practices using jQuery. Rather than performing large and expensive operations across the entire HTML document, Backbone views provide a `$` method that performs jQuery operations locally within the view's container element:
-	
-	// Find all "li" tags locally within the view's container:
-	muppetsList.$('li');
 
-Under the hood, using `view.$('…')` is synonymous with calling `view.$el.find('…')`. These localized queries greatly cut down on superfluous DOM operations.
+```javascript	
+// Find all "li" tags locally within the view's container:
+muppetsList.$('li');
+```
+
+Under the hood, using `view.$('...')` is synonymous with calling `view.$el.find('...')`. These localized queries greatly cut down on superfluous DOM operations.
 
 ### Attaching a view's data source
 
 A view is responsible for binding its document element to a model or a collection instance, provided to the view as a *constructor option*. For example:
 	
-	var myModel = new MyModel();
-	var myView = new MyView({model: myModel});
-	
-	// The provided model is attached directly onto the view:
-	console.log(myView.model === myModel); // << true
+```javascript
+var myModel = new MyModel();
+var myView = new MyView({model: myModel});
 
-Attach a model to a view by providing a `{model: …}` constructor option:
+// The provided model is attached directly onto the view:
+console.log(myView.model === myModel); // << true
+```
 
-	var KermitModel = Backbone.Model.extend({
-		url: '/muppets/1'
-		defaults: { . . . }
-	});
-	
-	var MuppetsListItemView = Backbone.View.extend({
-		tagName: 'li',
-		className: 'muppet',
-		
-		initialize: function() {
-			console.log(this.model); // << KermitModel!!
-		}
-	});
-	
-	// Create Model and View instances:
-	var kermitModel = new KermitModel();
-	var kermitView = new MuppetsListItemView({model: kermitModel});
+Attach a model to a view by providing a `{model: ...}` constructor option:
 
-Attach a collection to a view by providing a `{collection: …}` constructor option:
+```javascript
+var KermitModel = Backbone.Model.extend({
+  url: '/muppets/1',
+  defaults: { . . . }
+});
+  
+var MuppetsListItemView = Backbone.View.extend({
+  tagName: 'li',
+  className: 'muppet',
+  
+  initialize: function() {
+    console.log(this.model); // << KermitModel!!
+  }
+});
+  
+// Create Model and View instances:
+var kermitModel = new KermitModel();
+var kermitView = new MuppetsListItemView({model: kermitModel});
+```
 
-	var MuppetsModel = Backbone.Model.extend({ . . . });
-	
-	var MuppetsCollection = Backbone.Collection.extend({
-		model: MuppetsModel,
-		url: '/muppets'
-	});
-	
-	var MuppetsListView = Backbone.View.extend({
-		el: '#muppets-list',
-		
-		initialize: function() {
-			console.log(this.collection); // << MuppetsCollection!!
-		}
-	});
-	
-	// Create Collection and View instances:
-	var muppetsList = new MuppetsCollection();
-	var muppetsView = new MuppetsListView({collection: muppetsList});
+Attach a collection to a view by providing a `{collection: ...}` constructor option:
+
+```javascript
+var MuppetsModel = Backbone.Model.extend({ . . . });
+  
+var MuppetsCollection = Backbone.Collection.extend({
+  model: MuppetsModel,
+  url: '/muppets'
+});
+  
+var MuppetsListView = Backbone.View.extend({
+  el: '#muppets-list',
+  
+  initialize: function() {
+    console.log(this.collection); // << MuppetsCollection!!
+  }
+});
+
+// Create Collection and View instances:
+var muppetsList = new MuppetsCollection();
+var muppetsView = new MuppetsListView({collection: muppetsList});
+```
 
 In the above examples, the provided data sources are attached directly to their view instances, thus allowing the views to reference those sources as `this.model` or `this.collection`. It will be the view's job to render its data source into its DOM element, and pass user input data from the DOM back into its data source.
 
@@ -431,37 +441,39 @@ However, Backbone does prescribe a workflow for *where* and *when* rendering occ
 
 A simple implementation:
 
-	<div id="kermit-view"></div>
-	
-	<script>
-	var KermitModel = Backbone.Model.extend({
-		url: '/muppets/1',
-		defaults: {
-			name: '',
-			occupation: ''
-		}
-	});
-	
-	ver KermitView = Backbone.View.extend({
-		el: '#kermit-view',
-		
-		initialize: function() {
-			this.listenTo(this.model, 'sync change', this.render);
-			this.model.fetch();
-			this.render();
-		},
-		
-		render: function() {
-			var html = '<b>Name:</b> ' + this.model.get('name');
-			html += ', occupation: ' + this.model.get('occupation');
-			this.$el.html(html);
-			return this;
-		}
-	});	
-	
-	var kermit = new KermitModel();
-	var kermitView = new KermitView({model: kermit});
-	</script>
+```html
+<div id="kermit-view"></div>
+
+<script>
+var KermitModel = Backbone.Model.extend({
+  url: '/muppets/1',
+  defaults: {
+    name: '',
+    occupation: ''
+  }
+});
+
+ver KermitView = Backbone.View.extend({
+  el: '#kermit-view',
+
+  initialize: function() {
+    this.listenTo(this.model, 'sync change', this.render);
+    this.model.fetch();
+    this.render();
+  },
+
+  render: function() {
+    var html = '<b>Name:</b> ' + this.model.get('name');
+    html += ', occupation: ' + this.model.get('occupation');
+    this.$el.html(html);
+    return this;
+  }
+});
+
+var kermit = new KermitModel();
+var kermitView = new KermitView({model: kermit});
+</script>
+````
 
 In the above example, a simple render cycle is formed:
 
@@ -474,35 +486,42 @@ At the core of this workflow is *event-driven behavior*. View rendering should N
 
 To simplify the process of rendering model data into display-ready markup, parsed HTML templates are commonly used. An HTML template looks generally like this:
 
-	<p><a href="/muppets/<%= id %>"><%= name %></a></p>
-	<p>Job: <i><%= occupation %></i></p>
+```html
+<p><a href="/muppets/<%= id %>"><%= name %></a></p>
+<p>Job: <i><%= occupation %></i></p>
+```
 
 Look familiar? Template rendering on the front-end is very similar to server-side HTML rendering. We just need a JavaScript template utility to parse these template strings.
 
-There are numerous JavaScript template libraries available. For some reason, [Handlebars](https://github.com/wycats/handlebars.js/) is incredibly popular among Backbone developers… personally, I find this odd considering that Underscore has a [perfectly capable template renderer](http://underscorejs.org/#template) built in, and is thus omnipresent all Backbone apps. For this primer, we'll be using the Underscore template renderer.
+There are numerous JavaScript template libraries available. In fact, Underscore has a [built in template renderer](http://underscorejs.org/#template), thus making it omnipresent in all Backbone apps. For this primer, we'll be using the Underscore template renderer.
 
 To implemented a front-end template, we first need to define the raw-text markup. Here's a quick and easy trick for hiding raw template text within HTML documents: include the raw text in a `<script>` tag with a bogus script type. For example:
 
-	<script type="text/template" id="muppet-item-tmpl">
-		<p><a href="/muppets/<%= id %>"><%= name %></a></p>
-		<p>Job: <i><%= occupation %></i></p>
-	</script>
+```html
+<script type="text/template" id="muppet-item-tmpl">
+  <p><a href="/muppets/<%= id %>"><%= name %></a></p>
+  <p>Job: <i><%= occupation %></i></p>
+</script>
+```
 
 The above `<script>` tag defines a bogus `type="text/template"` attribute. This isn't a valid script type, so the script tag's contents are ignored by HTML parsers. However––we can still access that ignored script tag within the DOM, extract its raw text content, and parse that text into a template. To create a JavaScript template, we do this:
 
-	var tmplText = $('#muppet-item-tmpl').html();
-	var muppetTmpl = _.template(tmplText);
-	
+```javascript
+var tmplText = $('#muppet-item-tmpl').html();
+var muppetTmpl = _.template(tmplText);
+```
+
 The Underscore `template` method parses our raw text into a reusable *template function*. This template function may be called repeatedly with different data sources, and will generate a parsed HTML string for each source. For example, let's quickly load and render Kermit:
 
-	
-	var muppetTmpl = _.template( $('#muppet-item-tmpl').html() );
-	var kermit = new KermitModel();
-	
-	kermit.fetch().then(function() {
-		var html = muppetTmpl(kermit.toJSON());
-	});
-	
+```javascript
+var muppetTmpl = _.template( $('#muppet-item-tmpl').html() );
+var kermit = new KermitModel();
+
+kermit.fetch().then(function() {
+  var html = muppetTmpl(kermit.toJSON());
+});
+```
+
 	// Resulting HTML string:
 	<p><a href="/muppets/1">Kermit</a></p>
 	<p>Job: <i>being green</i></p>
@@ -513,42 +532,44 @@ In order to render a Backbone Model using a generic template, we must first seri
 
 Let's revise the earlier rendering example to include a parsed template:
 
-	<div id="kermit-view"></div>
-	
-	<script type="text/template" id="muppet-tmpl">
-		<p><a href="/muppets/<%= id %>"><%= name %></a></p>
-		<p>Job: <i><%= occupation %></i></p>
-	</script>
-	
-	<script>
-	var KermitModel = Backbone.Model.extend({
-		url: '/muppets/1',
-		defaults: {
-			name: '',
-			occupation: ''
-		}
-	});
-	
-	ver KermitView = Backbone.View.extend({
-		el: '#kermit-view',
-		template: _.template($('#muppet-tmpl').html()),
-		
-		initialize: function() {
-			this.listenTo(this.model, 'sync change', this.render);
-			this.model.fetch();
-			this.render();
-		},
-		
-		render: function() {
-			var html = this.template(this.model.toJSON());
-			this.$el.html(html);
-			return this;
-		}
-	});	
-	
-	var kermit = new KermitModel();
-	var kermitView = new KermitView({model: kermit});
-	</script>
+```html
+<div id="kermit-view"></div>
+
+<script type="text/template" id="muppet-tmpl">
+  <p><a href="/muppets/<%= id %>"><%= name %></a></p>
+  <p>Job: <i><%= occupation %></i></p>
+</script>
+
+<script>
+var KermitModel = Backbone.Model.extend({
+  url: '/muppets/1',
+  defaults: {
+    name: '',
+    occupation: ''
+  }
+});
+
+var KermitView = Backbone.View.extend({
+  el: '#kermit-view',
+  template: _.template($('#muppet-tmpl').html()),
+
+  initialize: function() {
+    this.listenTo(this.model, 'sync change', this.render);
+    this.model.fetch();
+    this.render();
+  },
+
+  render: function() {
+    var html = this.template(this.model.toJSON());
+    this.$el.html(html);
+    return this;
+  }
+});
+
+var kermit = new KermitModel();
+var kermitView = new KermitView({model: kermit});
+</script>
+```
 
 Using a parsed template greatly simplifies the `render` method, especially as the size and complexity of the rendering increases. Also note that our template function is generated once and cached as a member of the view class. Generating template functions is slow, therefore it's best to retain a template function that will be used repeatedly.
 
@@ -556,31 +577,33 @@ Using a parsed template greatly simplifies the `render` method, especially as th
 
 Next up, a view must capture user input events--whether that's an element click, text input, or changes in keyboard focus. Backbone Views provide a convenient way of declaring user interface events using an `events` object. The `events` object defines a mapping of DOM event triggers to handler methods on the view.
 
-	<div id="kermit-view">
-		<label>Name:</label> <input type="text" name="name" class="name">
-		<button class="save">Save</button>
-	</div>
-	
-	<script>
-	ver KermitView = Backbone.View.extend({
-		el: '#kermit-view',
-		
-		events: {
-			'change .name': 'onChangeName',
-			'click .save': 'onSave'
-		},
-		
-		onChangeName: function(evt) {
-			this.model.set('name', evt.currentTarget.value);
-		},
-		
-		onSave: function(evt) {
-			this.model.save();
-		}
-	});
-	
-	var kermitView = new KermitView({model: new KermitModel()});
-	</script>
+```html
+<div id="kermit-view">
+  <label>Name:</label> <input type="text" name="name" class="name">
+  <button class="save">Save</button>
+</div>
+
+<script>
+var KermitView = Backbone.View.extend({
+  el: '#kermit-view',
+
+  events: {
+    'change .name': 'onChangeName',
+    'click .save': 'onSave'
+  },
+
+  onChangeName: function(evt) {
+    this.model.set('name', evt.currentTarget.value);
+  },
+
+  onSave: function(evt) {
+    this.model.save();
+  }
+});
+
+var kermitView = new KermitView({model: new KermitModel()});
+</script>
+```
 	
 To summarize the structure of the above `events` object:
 
@@ -589,7 +612,7 @@ To summarize the structure of the above `events` object:
 
 Be mindful that event handler methods should be kept fairly simple, and remain focused on how each DOM event trigger relates to a behavior of the underlying model.
 	
-### A simple REST application
+### A Simple REST Application
 
 Now its time to put it all together. Let's breakdown a complete RESTful application that performs all CRUD methods with our API.
 
@@ -601,49 +624,53 @@ Down below, a template is defined for rendering individual list items. Note that
 
 Finally, we'll include our application's JavaScript as an external script. We can assume that all further example code will be included in `muppet-app.js`.
 
-	<div id="muppets-app">
-		<ul class="muppets-list"></ul>
-		
-		<div class="muppet-create">
-			<b>Add a Muppet</b>
-			<fieldset>
-				<label for="muppet-name">Name:</label>
-				<input id="muppet-name" type="text">
-			</fieldset>
-			<fieldset>
-				<label for="muppet-job">Job:</label>
-				<input id="muppet-job" type="text">
-			</fieldset>
-			<button class="create">Create Muppet!</button>
-		</div>
-	</div>
-	
-	<script type="text/template" id="muppet-item-tmpl">
-		<p><a href="/muppets/<%= id %>"><%= name %></a></p>
-		<p>Job: <i><%= occupation %></i></p>
-		<button class="remove">x</button>
-	</script>
-	
-	<script src="muppet-app.js"></script>
+```html
+<div id="muppets-app">
+  <ul class="muppets-list"></ul>
+
+  <div class="muppet-create">
+    <b>Add a Muppet</b>
+    <fieldset>
+      <label for="muppet-name">Name:</label>
+      <input id="muppet-name" type="text">
+    </fieldset>
+    <fieldset>
+      <label for="muppet-job">Job:</label>
+      <input id="muppet-job" type="text">
+    </fieldset>
+    <button class="create">Create Muppet!</button>
+  </div>
+</div>
+
+<script type="text/template" id="muppet-item-tmpl">
+  <p><a href="/muppets/<%= id %>"><%= name %></a></p>
+  <p>Job: <i><%= occupation %></i></p>
+  <button class="remove">x</button>
+</script>
+
+<script src="muppet-app.js"></script>
+```
 	
 #### 2. The Model and Collection
 
 Now in `"muppet-app.js"`, the first structures we'll define is the Model class for individual list items, and the Collection class for managing a list of models. The Collection class is configured with the URL of our API endpoint.
 
-	// Model class for each Muppet item
-	var MuppetModel = Backbone.Model.extend({
-		defaults: {
-			id: null,
-			name: null,
-			occupation: null
-		}
-	});
-	
-	// Collection class for the Muppets list endpoint
-	var MuppetCollection = Backbone.Collection.extend({
-		model: MuppetModel,
-		url: '/muppets'
-	});
+```javascript
+// Model class for each Muppet item
+var MuppetModel = Backbone.Model.extend({
+  defaults: {
+  id: null,
+    name: null,
+    occupation: null
+  }
+});
+
+// Collection class for the Muppets list endpoint
+var MuppetCollection = Backbone.Collection.extend({
+  model: MuppetModel,
+  url: '/muppets'
+});
+```
 	
 #### 3. A List Item View
 
@@ -651,26 +678,28 @@ The first View class that we'll want to define is for individual list items. Thi
 
 This view also configures an event for mapping clicks on the "remove" button to its model's `destroy` method (which will remove the model from its parent collection, and then dispatch a `DELETE` request from the model to the API).
 
-	// View class for displaying each muppet list item
-	var MuppetsListItemView = Backbone.View.extend({
-		tagName: 'li',
-		className: 'muppet',
-		template: _.template($('#muppet-item-tmpl').html()),
-		
-		render: function() {
-			var html = this.template(this.model.toJSON());
-			this.$el.html(html);
-			return this;
-		},
-		
-		events: {
-			'click .remove': 'onRemove'
-		},
-		
-		onRemove: function() {
-			this.model.destroy();
-		}
-	});
+```javascript
+// View class for displaying each muppet list item
+var MuppetsListItemView = Backbone.View.extend({
+  tagName: 'li',
+  className: 'muppet',
+  template: _.template($('#muppet-item-tmpl').html()),
+  
+  render: function() {
+    var html = this.template(this.model.toJSON());
+    this.$el.html(html);
+    return this;
+  },
+  
+  events: {
+    'click .remove': 'onRemove'
+  },
+  
+  onRemove: function() {
+    this.model.destroy();
+  }
+});
+```
 	
 #### 4. A List View
 
@@ -682,56 +711,60 @@ This view renders a list item for each model in its collection. It first finds a
 
 Lastly, this view configures an event that maps clicks on the "create" button to collecting form input, and creating a new collection item based on the input data.
 
-	// View class for rendering the list of all muppets
-	var MuppetsListView = Backbone.View.extend({
-		el: '#muppets-app',
-		
-		initialize: function() {
-			this.listenTo(this.collection, 'sync', this.render);
-		},
-		
-		render: function() {
-			var $list = this.$('ul.muppets-list').empty();
-			
-			this.collection.each(function(model) {
-				var item = new MuppetsListItemView({model: model});
-				$list.append(item.render().$el);
-			}, this);
-			
-			return this;
-		},
-		
-		events: {
-			'click .create': 'onCreate'
-		},
-		
-		onCreate: function() {
-			var $name = this.$('#muppet-name');
-			var $job = this.$('#muppet-job');
-			
-			if ($name.val()) {
-				this.collection.create({
-					name: $name.val(),
-					occupation: $job.val()
-				});
-				
-				$name.val('');
-				$job.val('');
-			}
-		}
-	});
+```javascript
+// View class for rendering the list of all muppets
+var MuppetsListView = Backbone.View.extend({
+  el: '#muppets-app',
+
+  initialize: function() {
+    this.listenTo(this.collection, 'sync', this.render);
+  },
+
+  render: function() {
+    var $list = this.$('ul.muppets-list').empty();
+
+    this.collection.each(function(model) {
+      var item = new MuppetsListItemView({model: model});
+      $list.append(item.render().$el);
+    }, this);
+
+    return this;
+  },
+
+  events: {
+    'click .create': 'onCreate'
+  },
+
+  onCreate: function() {
+    var $name = this.$('#muppet-name');
+    var $job = this.$('#muppet-job');
+
+    if ($name.val()) {
+      this.collection.create({
+        name: $name.val(),
+        occupation: $job.val()
+      });
+
+      $name.val('');
+      $job.val('');
+    }
+  }
+});
+```
 	
 #### 5. Instantiation
 
 Finally, we need to build instances of our components. We'll construct a collection instance to load data, and then construct a list view instance to display it. When our application components are all configured, all that's left to do is tell the collection to `fetch` for data!
 
-	// Create a new list collection, a list view, and then fetch list data:
-	var muppetsList = new MuppetsCollection();
-	var muppetsView = new MuppetsListView({collection: muppetsList});
-	muppetsList.fetch();
+```javascript
+// Create a new list collection, a list view, and then fetch list data:
+var muppetsList = new MuppetsCollection();
+var muppetsView = new MuppetsListView({collection: muppetsList});
+muppetsList.fetch();
+```
 
 ### Getting View Support
 
-View management is by far the least regulated component of Backbone, and yet is –ironically– among the most uniquely disciplined roles in front-end engineering. While `Backbone.View` provides some very useful low-level utility features, it provides few high-level workflow features. As a result, major Backbone extensions including [Marionette](http://marionettejs.com/) and [LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) have become popular. Also see [ContainerView](https://github.com/gmac/backbone.containerview) for a minimalist extension of core Backbone.View features.
+View management is by far the least regulated component of Backbone, and yet is ironically among the most disciplined roles in front-end engineering. While `Backbone.View` provides some very useful low-level utility features, it provides few high-level workflow features. As a result, major Backbone extensions including [Marionette](http://marionettejs.com/) and [LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) have become popular. Also see [ContainerView](https://github.com/gmac/backbone.containerview) for a minimalist extension of core Backbone.View features.
 
 Thanks for reading. That's Backbone in a nutshell.
