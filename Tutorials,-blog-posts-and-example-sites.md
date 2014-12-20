@@ -152,6 +152,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * [Developing a Backbone.js Edge](https://gumroad.com/l/mtan/$5off) ([more info](http://bleedingedgepress.com/our-books/backbone-js/))
 * [Instant Backbone.js Application Development](http://www.packtpub.com/backbonejs-application-development/book) by Thomas Hunter II
 * [Backbone.js Testing](http://www.packtpub.com/backbonejs-testing/book) by Ryan Roemer
+* [Full Stack Web Development with Backbone.js](http://pipefishbook.com) by Patrick Mulder
 
 ## Tutorials and Blog Posts
 * Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)
