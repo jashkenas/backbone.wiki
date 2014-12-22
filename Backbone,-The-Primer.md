@@ -2,6 +2,15 @@ A common sentiment from developers coming to Backbone is that they don't know wh
 
 The core of Backbone provides a comprehensive RESTful service package. This primer assumes that you have a basic understanding of REST services, and will focus on the interactions of Backbone components with RESTful data services.
 
+## Table of Contents
+
+- [What's In The Box?](#whats-in-the-box)
+- [RESTful Resources](#restful-resources)
+- [Using Models](#using-models)
+- [Using Collections](#using-collections)
+- [Backbone CRUD](#backbone-crud)
+- [Using Events](#using-events)
+- [Using Views](#using-views)
 
 ## What's In The Box?
 
@@ -19,13 +28,23 @@ A view connects a model to its visual representation in the HTML Document Object
 - ### Bonus... Underscore!
 Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package!
 
-While Backbone does include additional useful features (such as Backbone.Router), we'll just focus on these core components here in this primer.
+Backbone does include additional useful features (such as Backbone.Router), however we'll just be focusing on these components for this primer.
 
-## Got REST Services?
+## RESTful Resources
 
 For this primer, let's assume the following RESTful Muppets data service is available:
 
-- `GET /muppets/`  
+```
+GET  /muppets/ ...... Reads all Muppets.
+POST /muppets/ ...... Creates a new Muppet.
+GET  /muppets/:id ... Reads a Muppet.
+PUT  /muppets/:id ... Updates a Muppet.
+DEL  /muppets/:id ... Destroys a Muppet.
+```
+
+### Data Structures
+
+- `GET /muppets/`
 
 Gets a list of all Muppets within the application. Returns an array of all Muppet models (with some additional meta data):
 
@@ -49,7 +68,7 @@ Gets a list of all Muppets within the application. Returns an array of all Muppe
 }
 ```
 
-- `POST /muppets/`  
+- `POST /muppets/`
 
 Creates a new Muppet model based on the posted data. Returns the newly created model:
 
@@ -61,9 +80,9 @@ Creates a new Muppet model based on the posted data. Returns the newly created m
 }
 ```
 
-- `GET /muppets/:id`  
-- `PUT /muppets/:id`  
-- `DEL /muppets/:id`  
+- `GET /muppets/:id`
+- `PUT /muppets/:id`
+- `DEL /muppets/:id`
 
 Gets, modifies, and/or deletes a specific user model. All actions return the requested/modified model:
 
@@ -272,7 +291,7 @@ Some API designs may also support using the `PATCH` method to perform partial mo
 kermit.save('occupation', 'being awesome', {patch: true});
 ```
 
-## Binding Events
+## Using Events
 
 Backbone also provides a robust Events framework, based upon the [observer pattern](http://en.wikipedia.org/wiki/Observer_pattern). A major benefit of Backbone Events is their support for *context passing*, or, specifying what `this` refers to when an event handler is triggered:
 
