@@ -7,3 +7,8 @@ A Firebug extension to debug Backbone based applications running off web-browser
 Chrome Developer Tools extension for debugging Backbone.js applications. Displays in real-time all the application views, models, collections and routers, with detailed information such as handled jQuery events, model attributes, collection models, sync status, events triggered and more.
 
 [[https://github.com/Maluen/Backbone-Debugger]]
+
+### Marionette Inspector
+Chrome extension for working with Backbone Marionette apps.
+
+[[https://github.com/marionettejs/marionette.inspector]]
