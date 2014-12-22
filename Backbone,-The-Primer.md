@@ -26,7 +26,7 @@ Collections manage a set of models, and sync with REST services. A collection pr
 A view connects a model to its visual representation in the HTML Document Object Model (or, the "DOM"). Views render their associated model's data into the DOM, and capture user input from the DOM to send back into the model.
 
 - ### Bonus... Underscore!
-Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package!
+Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package.
 
 Backbone does include additional useful features (such as Backbone.Router), however we'll just be focusing on these components for this primer.
 
@@ -113,7 +113,7 @@ Kermit's model does two things:
 - It defines a RESTful URL for his model to sync with, and...
 - It defines default attributes for his model. Default attributes are useful for representing API data composition within your front-end code. Also, these defaults guarantee that your model is always fully formed, even before loading its data from the server.
 
-However, what IS that `KermitModel` object? Whenever you extend a Backbone component, **you always get back a Constructor function** (this is REALLY important!). That means we need to create an instance of the model before using it:
+However, what IS that `KermitModel` object? Whenever you extend a Backbone component, **you always get back a Constructor function** (this is REALLY important). That means we need to create an instance of the model before using it:
 
 ```javascript
 var kermit = new KermitModel();
@@ -202,7 +202,7 @@ var MuppetCollection = Backbone.Collection.extend({
 });
 ```
 
-A Collection's `parse` method receives raw data loaded from REST services, and may return a specific portion of that data to be loaded into the collection. In Backbone, both Models and Collections support the definition of a `parse` method. Using `parse` is very useful for reconciling minor differences between your API design and your front-end application architecture (which often times won't map one-to-one, and that's okay!).
+A Collection's `parse` method receives raw data loaded from REST services, and may return a specific portion of that data to be loaded into the collection. In Backbone, both Models and Collections support the definition of a `parse` method. Using `parse` is very useful for reconciling minor differences between your API design and your front-end application architecture (which often times won't map one-to-one, and that's okay).
 
 With the `parse` method in place, the following now happens upon fetching the collection:
 
@@ -248,7 +248,7 @@ var MuppetCollection = Backbone.Collection.extend({
 });
 ```
 
-Notice above that the model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"<collection.url>/<model.id>"`. This means that after fetching the collection, our Kermit model (with an id of "1") will automatically be configured to sync with a url of `"/muppets/1"`.
+Notice above that the model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"<collection.url>/<model.id>"`. This means that after fetching the collection, our Kermit model (with an id of `1`) will automatically be configured to sync with a url of `"/muppets/1"`.
 
 ### Create
 
@@ -334,7 +334,7 @@ Review Backbone's [catalog of built-in events](http://backbonejs.org/#Events-cat
 
 ## Using Views
 
-Views create linkage between data sources (Models and Collections) and display elements. As a general rule, Views should map one-to-one with each data source present – meaning  that one view controller is created for each collection and each model represented within the display.
+A **View** manages the visual layer placed in front of a model or collection.
 
 ### Creating a view's container element
 
@@ -770,7 +770,7 @@ var MuppetsListView = Backbone.View.extend({
 	
 #### 5. Instantiation
 
-Finally, we need to build instances of our components. We'll construct a collection instance to load data, and then construct a list view instance to display it. When our application components are all configured, all that's left to do is tell the collection to `fetch` for data!
+Finally, we need to build instances of our components. We'll construct a collection instance to load data, and then construct a list view instance to display it. When our application components are all configured, all that's left to do is tell the collection to `fetch` for data.
 
 ```javascript
 // Create a new list collection, a list view, and then fetch list data:
