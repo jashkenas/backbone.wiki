@@ -15,7 +15,7 @@ Recommended for DOM manipulation and Ajax. [[http://jquery.com]]
 
 ### Lo-Dash
 
-A performance-minded Underscore alternative with customs builds and additional features. [[http://lodash.com/]]
+An Underscore alternative with customs builds and additional features. [[http://lodash.com/]]
 
 ### Zepto
 
