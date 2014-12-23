@@ -20,7 +20,7 @@ The first thing to familiarize with are the basic components provided by Backbon
 Models store application data, and sync with REST services. A model may predefine its default attributes, and will emit events when any of its managed data attributes change.
 
 - ### Backbone.Collection
-Collections manage a set of models, and sync with REST services. A collection provides basic search methods for querying its managed models, and emits events when the composition of its models change.
+Collections manage a set of models, and sync with REST services. A collection provides basic search methods for querying its managed models, and emits events when any models are added, removed, sorted and/or changed.
 
 - ### Backbone.View
 A view connects a model to its visual representation in the HTML Document Object Model (or, the "DOM"). Views render their associated model's data into the DOM, and capture user input from the DOM to send back into the model.
@@ -113,7 +113,11 @@ Kermit's model does two things:
 - It defines a RESTful URL for his model to sync with, and...
 - It defines default attributes for his model. Default attributes are useful for representing API data composition within your front-end code. Also, these defaults guarantee that your model is always fully formed, even before loading its data from the server.
 
-However, what IS that `KermitModel` object? Whenever you extend a Backbone component, **you always get back a Constructor function** (this is REALLY important). That means we need to create an instance of the model before using it:
+However, what IS that `KermitModel` object? When you extend a Backbone component, **you always get back a constructor function**. This is really important. So important, in fact, that we should repeat that rule:
+
+> When you extend a Backbone component, **you always get back a constructor function**.
+
+So, because extending a Backbone component gives us a constructor function, that means we need to create an *instance* of the component before using it. Let's build an instance of the `KermitModel`:
 
 ```javascript
 var kermit = new KermitModel();
@@ -130,13 +134,13 @@ After creating a new instance of our Kermit model, we call `fetch` to have it lo
 
 - `fetch`: fetches the model's data from its REST service using a `GET` request.  
 - `get`: gets a named attribute from the model.  
-- `set`: sets values for named model attributes (without saving to the server).
-- `save`: sets attributes, and then saves the model data to the server using a `PUT` request.
-- `destroy`: decommissions the model, and removes it from the server using a `DELETE` request.
+- `set`: sets values for named model attributes (without persisting).
+- `save`: sets attributes, and then persists the model data using a `PUT` request.
+- `destroy`: decommissions the model, and persists this using a `DELETE` request.
 
 ## Using Collections
 
-Collections handle the loading and management of a list of models. We must first define a Model class for the list's items, and then attach that model class to a managing collection:
+Collections handle the loading and management of a set of models. We first define a Model class to be used for the set of models, and then attach that Model class to a managing collection along with an endpoint URL:
 
 ```javascript
 var MuppetModel = Backbone.Model.extend({
@@ -153,7 +157,7 @@ var MuppetCollection = Backbone.Collection.extend({
 });
 ```
 
-In the above example, `MuppetsCollection` will load data from the `"/muppets"` list endpoint. It will then construct the loaded data into a list of `MuppetModel` instances.
+In the above example, `MuppetsCollection` will load data from the `"/muppets"` list endpoint. It will then construct the loaded data into a set of `MuppetModel` instances.
 
 To load our collection of Muppet models, we build a collection instance and then call `fetch`:
 
@@ -165,7 +169,7 @@ muppets.fetch().then(function() {
 });
 ```
 
-Easy, right? However, there's a problem here: our collection only created a single model. We were *supposed* to get back a list of two items. Let's review again what the `GET /muppets/` service returns...
+Easy, right? However, there's a problem here: our collection only created a single model. We were *supposed* to get back a list of two items. Let's review again what the `GET /muppets/` service returned...
 
 ```json
 {
@@ -187,9 +191,9 @@ Easy, right? However, there's a problem here: our collection only created a sing
 }
 ```
 	
-We can see that this list data does indeed contain two records, however our collection only created one model instance. Why? The reason is because Collections are derived from Arrays, while Models are derived from Objects. In this case, our root data structure is an *Object* (not an Array), so our collection tried to parse the returned data directly into a model.
+We can see that this list data does indeed contain two records, however our collection only fetched one model instance. Why? The reason is because Collections are derived from Arrays, while Models are derived from Objects. In this case, our root data structure is an *Object* (not an array), so our collection tried to parse the returned data directly into a model.
 
-What we really want is for our collection to populate its list from the `"muppets"` array property of the returned data object. To address this, we simply add a `parse` method onto our collection:
+What we really want is for our collection to populate the set from the `"muppets"` array property of the returned data object. To address this, we simply add a `parse` method onto our collection:
 
 ```javascript
 var MuppetCollection = Backbone.Collection.extend({
@@ -202,7 +206,7 @@ var MuppetCollection = Backbone.Collection.extend({
 });
 ```
 
-A Collection's `parse` method receives raw data loaded from REST services, and may return a specific portion of that data to be loaded into the collection. In Backbone, both Models and Collections support the definition of a `parse` method. Using `parse` is very useful for reconciling minor differences between your API design and your front-end application architecture (which often times won't map one-to-one, and that's okay).
+A Collection's `parse` method receives raw data loaded from our API, and may return a subset of that data to be loaded into the collection. In Backbone, both Models and Collections support the definition of a `parse` method. Using `parse` is very useful for reconciling differences between your API design and your front-end application architecture (which often times won't map one-to-one, and that's okay).
 
 With the `parse` method in place, the following now happens upon fetching the collection:
 
@@ -221,13 +225,13 @@ muppets.findWhere({name: 'Gonzo'}); // >> returns the "Gonzo" model
 	
 Success! The returned list of Muppets were parsed as expected into a collection of `MuppetModel` instances, and the Collection provided some basic methods for querying them. Commonly used Collection methods include:
 
-- `fetch`: fetches the collection's data from its REST service using a `GET` request.
-- `create`: adds a new model into the collection, and creates it at the API via `POST`.
-- `add`: adds a new model into the collection without telling the API.
-- `remove`: removes a model from the collection without telling the API.
-- `get`: gets a model from the collection by id reference.
+- `fetch`: fetches the collection's data using a `GET` request.
+- `create`: adds a new model into the collection, and persists it via `POST`.
+- `add`: adds a new model into the collection without persisting.
+- `remove`: removes a model from the collection without persisting.
+- `get`: gets a model from the collection by `id` reference.
 - `at`: gets a model from the collection by index.
-- `find`: finds all records matching a specific search criteria.
+- `find`: finds all records matching specific search criteria.
 
 ## Backbone CRUD
 
@@ -248,11 +252,11 @@ var MuppetCollection = Backbone.Collection.extend({
 });
 ```
 
-Notice above that the model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"<collection.url>/<model.id>"`. This means that after fetching the collection, our Kermit model (with an id of `1`) will automatically be configured to sync with a url of `"/muppets/1"`.
+Note above that the Model class does NOT define a `url` endpoint to sync with. This is because models within a collection will automatically construct their `url` reference as `"<collection.url>/<model.id>"`. This means that after fetching the collection, our Kermit model (with an id of `1`) will automatically be configured to sync with a url of `"/muppets/1"`.
 
 ### Create
 
-Use `Collection.create` to `POST` new data to a list endpoint. The API should return complete data for the new database record, including its assigned id. The new model is created immediately within the front-end collection.
+Use `Collection.create` to `POST` new data to a list endpoint. The API should return complete data for the new database record, including its assigned `id`. The new model is created immediately within the front-end collection, unless specifically told to wait for a response from the server.
 
 ```javascript
 muppetsList.create({name: 'Piggy', occupation: 'fashionista'});
@@ -260,7 +264,7 @@ muppetsList.create({name: 'Piggy', occupation: 'fashionista'});
 
 ### Read
 
-Use `Collection.fetch` or `Model.fetch` to load data via `GET`. For models, you'll generally only need to call `fetch` for models without a parent collection.
+Use `Collection.fetch` or `Model.fetch` to load data via `GET`. You generally shouldn't need to call `fetch` on models within a collection, given that their data will be fetched with the set.
 
 ```javascript
 kermit.fetch();
@@ -269,10 +273,16 @@ muppetsList.fetch();
 
 ### Update
 
-Use `Model.save` to `PUT` updated data for a model. The model's complete data is sent to the API.
+Use `Model.save` to `PUT` updated data for a model. The model's complete set of data attributes are sent to the API.
 
 ```javascript
 kermit.save('occupation', 'being awesome');
+```
+
+Some API configurations may also support the `PATCH` method to perform partial model updates (where only modified data attributes are sent to the API). This can be achieved in Backbone by calling `Model.save` and passing a `{patch: true}` option.
+
+```javascript
+kermit.save('occupation', 'being awesome', {patch: true});
 ```
 
 ### Destroy
@@ -281,14 +291,6 @@ Use `Model.destroy` to `DELETE` a model instance. The model will remove itself f
 
 ```javascript
 kermit.destroy();
-```
-
-### Patch
-
-Some API designs may also support using the `PATCH` method to perform partial model updates (where only modified data attributes are sent to the API). This can be achieved in Backbone by calling `Model.save` and passing a `{patch: true}` option.
-
-```javascript
-kermit.save('occupation', 'being awesome', {patch: true});
 ```
 
 ## Using Events
@@ -308,7 +310,7 @@ These reversed event binders allow a listening object to track its own event bin
 
 ### Model & Collection Events
 
-You may bind event handlers onto any model or collection (optionally passing in a handler context):
+You may bind event handlers onto any Model or Collection (or any other Backbone component for that matter). Remember that you can pass in a handler context to define what `this` references when the handler is called:
 
 ```javascript
 kermit.on('change', function() {
