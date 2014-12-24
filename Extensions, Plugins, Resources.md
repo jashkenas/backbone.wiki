@@ -332,7 +332,7 @@ as reloading on recreation with the same local storage key.
 * [[https://github.com/MSOpenTech/backbone-azure-mobile-services]]
 
 ### Backbone Faux Server
-* A (tiny) framework for mocking up server-side persistence / processing directly in JS.
+* A framework for mocking up server-side persistence / processing directly in JS.
 * Overrides Backbone.sync providing hooks ( _per_ resource, _per_ HTTP verb ) for your own custom persistence / processing scheme.
 * [[https://github.com/biril/backbone-faux-server]]
 
