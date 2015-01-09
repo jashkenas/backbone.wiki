@@ -981,7 +981,7 @@ Make your BackboneJS apps dance with a composite application structure!
 * Better application startup structure through application initializers
 * Built in event aggregator, for convenient application level events
 * RegionManagers to properly display / remove view instances, including memory leak cleanup
-* Source: [[https://github.com/derickbailey/backbone.marionette]]
+* Source: [[https://github.com/marionettejs/backbone.marionette]]
 * Reference application: [[http://bbclonemail.heroku.com]]
 
 ### Mixin.js
