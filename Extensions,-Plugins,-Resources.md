@@ -956,6 +956,9 @@ State-Based Routing/Control Manager for Backbone
 Frameworks
 ----------
 
+### BackSteroids, a Backbone framework for AppGyver's Steroids 
+* [[https://github.com/born2net/BackSteroids]] - A solid Mobile App architecture for AppGyver's Steroids framework that's powered by Backbone + Steroids (BackSteroids)
+
 ### Backbone StackView Boilerplate
 * [[https://github.com/born2net/Backbone-boilerplate-and-StackView]] - A backbone Single Page Application driven by the great StackView Library and delivers best practices and separation of concern through a Mediator; all wrapped up as a single, ready to start, Backbone boilerplate application.
 
