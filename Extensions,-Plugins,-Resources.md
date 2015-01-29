@@ -1039,6 +1039,11 @@ Other
 * A simple plugin to give poll capabilities to backbone collections and models that uses a refresh rate to actively fetch data and keep the collection or model updated.
 * [[https://github.com/pedrocatre/backbone-polling]]
 
+### backbone.wamp
+
+* WAMP protocol for Backbone Models and Collections (WebSocket)
+* [[https://github.com/darrrk/backbone.wamp]]
+
 ### Backbone.Advice: Functional mixins for Backbone modules
 
 * [[https://github.com/rhysbrettbowen/Backbone.Advice]]
