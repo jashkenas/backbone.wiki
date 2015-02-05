@@ -1057,3 +1057,19 @@ offline webApp for text editing.
    * Backend
      * Phalcon & Zephyr
 ![runbanner Creator screenshot](https://github.com/Mailcover/media-kit/blob/master/mailcover-index-page.jpg)
+
+## Balance Forecasting
+* _Link:_ [[https://balanceforecastingapp.com/]]
+* _Description:_ Balance Forecasting is a personal finance website that takes your recurring expenses and salary and shows you the future of your bank account.
+* _Other Technologies Used:_
+   * Frontend
+     * Backbone
+     * Marionette
+     * Backbone.picky
+     * Bootstrap
+   * Backend
+     * PHP
+     * Stormpath
+     * Slim
+     * Propel
+     * MySQL
