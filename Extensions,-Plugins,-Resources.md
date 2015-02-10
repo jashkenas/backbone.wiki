@@ -473,6 +473,17 @@ Provides filtering of Backbone collections using facets
 View
 ----
 
+### Backbone.View.Elements
+
+Backbone.View extension for convenient work with elements, CSS classes and selectors
+
+* Declarative style for elements, selectors and classes used in View
+* Cache for elements, so you need not to store them in properties
+* Convenient methods for classes manipulations
+* Project: [[https://github.com/backbonex/backbone.view.elements]]
+* API: [[https://github.com/backbonex/backbone.view.elements/blob/master/README.md]]
+* Tutorial: [[http://jifeon.blogspot.ru/2015/02/how-to-refactor-spaghetti.html]]
+
 ### Backbone.Assembler
 
 Plugin for Backbone that makes it easy to manage nested views
