@@ -204,6 +204,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * Integrating Backbone with Laravel PHP framework [maxoffsky blog](http://maxoffsky.com/maxoffsky-blog/building-restful-api-in-laravel-part-3-integration-with-backbonejs/)
 * Structuring your web apps via Backbone.JS [hegdeashwin-Backbone.github.com](https://github.com/hegdeashwin/Backbone)
 * [A faster start with Backbone.js](http://thinkingonthinking.com/fast-start-with-backbonejs/)
+* How to avoid jQuery spaghetti inside your Backbone views [jifeon.blogspot.com](http://jifeon.blogspot.com/2015/02/how-to-refactor-spaghetti.html)
 
 ## In other languages
 
@@ -215,6 +216,7 @@ Features of this app are client side data storage (localstorage), form validatio
 
 * Русская версия документации Backbone.js [backbonejs.ru](http://backbonejs.ru/)
 * Написание сложных интерфейсов с Backbone.js [habrahabr.ru](http://habrahabr.ru/blogs/javascript/118782/)
+* Как избегать лапши из jQuery внутри представлений Backbone.js [habrahabr.ru](http://habrahabr.ru/post/249373/)
 
 ### French
 
