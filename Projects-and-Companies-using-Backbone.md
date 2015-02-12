@@ -192,7 +192,7 @@ Reddit rewritten from the ground up using the Javascript framework [Backbone](ht
       * Handlebars
       * Express
 
-![Planza Screenshot](http://cl.ly/image/2d0B273r1G1x/planza.png)
+![Planza](http://cl.ly/image/2d0B273r1G1x/planza.png)
 
 ## Cocktail search
 * _Link:_ [[http://cocktails.djacap.net]] (requires recent Google Chrome or Firefox 22+)
