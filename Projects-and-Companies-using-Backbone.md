@@ -179,7 +179,7 @@ Reddit rewritten from the ground up using the Javascript framework [Backbone](ht
 ## Planza
 * _Link:_ [[https://planza.com]]
 * _Source:_ [[https://github.com/organizations/planza]]
-* _Description:_ A brand new web app that makes planning a breeze.
+* _Description:_ Share ideas and decide in group.
 * _Other Technologies Used:_
    * Backend
        * Node.js
@@ -192,7 +192,7 @@ Reddit rewritten from the ground up using the Javascript framework [Backbone](ht
       * Handlebars
       * Express
 
-![Planza Screenshot](http://cloud.planza.com/image/0J0C0z2i0e3M/dashboard.PNG)
+![Planza Screenshot](http://cl.ly/image/2d0B273r1G1x/planza.png)
 
 ## Cocktail search
 * _Link:_ [[http://cocktails.djacap.net]] (requires recent Google Chrome or Firefox 22+)
