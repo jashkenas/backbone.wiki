@@ -1078,3 +1078,8 @@ offline webApp for text editing.
 * _Link:_ [[https://concertwith.me/en_us/gigs-in-new-york-ny-usa?type=recommended&festival=all&place=18&month=all&tags%5B%5D=-1]]
 * _Description:_ Blazing fast searching/filtering for suitable concerts around you. Just try to switch preferences, click on links or search. Everything
 ![ConcertWith.me screenshot](https://s3.amazonaws.com/cdncwn/img/ConcertWithMe_NY.jpg)
+
+## Gigzmanagement Mobile Site
+* _Link:_ [[http://m.gigzmanagement.com]]
+* _Description:_ A backbone application with a single router for fast filtering and search of acts for wedding bands and DJs
+![Gigzmanagement screenshot](http://res.cloudinary.com/northstar/image/upload/v1427384967/gigz-screenshot_ta9uej.jpg)
