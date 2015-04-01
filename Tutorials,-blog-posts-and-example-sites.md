@@ -1,6 +1,7 @@
 ## Example Sites with Tutorials
 
 ### Todo App
+* Backbone-Components explained step by step by Todo Example: [[http://adrianmejia.com/blog/2012/09/11/backbone-dot-js-for-absolute-beginners-getting-started/]]
 * Story of the demo (not a tutorial): [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
 * Demo: [[http://localtodos.com/]]
 * Source: [[https://github.com/jeromegn/backbone.localstorage]]
