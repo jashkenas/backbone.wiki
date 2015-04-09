@@ -11,6 +11,7 @@ The core of Backbone provides a comprehensive RESTful service package. This prim
 - [Backbone CRUD](#backbone-crud)
 - [Using Events](#using-events)
 - [Using Views](#using-views)
+- [A Simple REST Application](#a-simple-rest-application)
 
 ## What's In The Box?
 
