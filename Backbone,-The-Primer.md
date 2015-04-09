@@ -687,7 +687,11 @@ var MuppetModel = Backbone.Model.extend({
 // Collection class for the Muppets list endpoint
 var MuppetCollection = Backbone.Collection.extend({
   model: MuppetModel,
-  url: '/muppets'
+  url: '/muppets',
+
+  parse: function(data) {
+    return data.muppets;
+  }
 });
 ```
 	
