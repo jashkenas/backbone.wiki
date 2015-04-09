@@ -677,7 +677,7 @@ Now in `"muppet-app.js"`, the first structures we'll define is the Model class f
 // Model class for each Muppet item
 var MuppetModel = Backbone.Model.extend({
   defaults: {
-  id: null,
+    id: null,
     name: null,
     occupation: null
   }
