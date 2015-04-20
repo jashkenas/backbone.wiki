@@ -846,6 +846,19 @@ Templates
 Helpers
 -------
 
+### Backbone.Mix
+
+Mixin pattern implementation for Backbone
+
+* using prototype inheritance;
+* provides ability to specify dependencies;
+* fast;
+* tested;
+* covered;
+* project: [[https://github.com/backbonex/backbone.mix]]
+* quick start: [[https://github.com/backbonex/backbone.mix/blob/master/README.md]]
+* concept: [[http://jifeon.blogspot.ru/2015/04/mixins-for-javascript-classes.html]]
+
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/creationix/dombuilder]]
 
