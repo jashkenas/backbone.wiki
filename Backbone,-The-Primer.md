@@ -27,7 +27,7 @@ Collections manage a set of models, and sync with REST services. A collection pr
 A view connects a model to its visual representation in the HTML Document Object Model (or, the "DOM"). Views render their associated model's data into the DOM, and capture user input from the DOM to send back into the model.
 
 - ### Bonus... Underscore!
-Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package.
+Backbone has two JavaScript library dependencies: jQuery and UnderscoreJS. Chances are good that you're familiar with jQuery. If you don't know Underscore, review its [documentation](http://underscorejs.org). Underscore provides common functional programming for working with data structures. When setting up Backbone, you get the full capabilities of Underscore as part of the package. jQuery is not a hard dependency and [[can be replaced|Using-Backbone-without-jQuery]].
 
 Backbone does include additional useful features (such as Backbone.Router), however we'll just be focusing on these components for this primer.
 
