@@ -1,5 +1,15 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+## Ayedeals
+* _Link:_ [[http://www.ayedeals.com/]]
+* _Description:_ Ayedeals.com uses live APIs to do realtime comparison of prices from your favorite sites. 
+* _Other Technologies Used:_
+
+    * NodeJS
+	* Express 
+	* MongoDB
+![Ayedeals.com](https://ayedeals.com/img/ayedeals.png)
+
 
 ## Overv.io
 /ˈoʊvəˌvjuː/
