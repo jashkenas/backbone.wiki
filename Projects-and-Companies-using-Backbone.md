@@ -8,7 +8,7 @@ The following is a list of companies and projects using Backbone.js in productio
     * NodeJS
 	* Express 
 	* MongoDB
-![Ayedeals.com](https://ayedeals.com/img/ayedeals.png)
+![Ayedeals.com](https://www.ayedeals.com/img/ayedeals.png)
 
 
 ## Overv.io
