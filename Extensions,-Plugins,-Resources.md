@@ -542,6 +542,10 @@ Github: https://github.com/gmac/backbone.epoxy
 * The plugin implements a two-way data binding between views and models/collections.
 * [[https://github.com/DreamTheater/Backbone.DataBinding]]
 
+### Backbone.TwoWayBind
+* Help to make a two-way bind from view to models/collections/model properties.
+* [[https://github.com/KKirito/backbone-two-way-bind]]
+
 ### Backbone.CollectionView
 
 Render Backbone.js collections with ease.
