@@ -68,7 +68,7 @@ Add an "aliasify" section to the application's `package.json`:
 ```
 {
     "aliasify": {
-        aliases: {
+        "aliases": {
             "jquery": "zepto"
         }
     }
@@ -85,8 +85,8 @@ Using WebPack, the [resolve.alias](http://webpack.github.io/docs/configuration.h
         path: __dirname + "/dist",
         filename: "bundle.js"
     }
-    resolve : {
-    	alias : {
+    resolve: {
+    	alias: {
 			"jquery": "zepto"
 		}
 	}
