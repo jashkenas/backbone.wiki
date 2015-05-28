@@ -68,7 +68,7 @@ Add an "aliasify" section to the application's `package.json`:
 ```
 {
     "browserify" {
-        transform: ["aliasify"]
+        "transform": ["aliasify"]
     },
     "aliasify": {
         "aliases": {
