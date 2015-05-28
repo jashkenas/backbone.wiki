@@ -30,11 +30,12 @@ _.each(view.$('.title'), function(el) {
 });
 ```
 
-With a different DOM library:
------------------------------
-Set the `Backbone.$` property to support Ender, Zepto or your favorite DOM library.
-
+Build tools
+===========
 By default Backbone attempts to load `$` for you. Either off the `window` object if global, through `define` if AMD, and `require` if CommonJS. If you use jQuery in your app this should work seamlessly.
+
+Without jQuery
+--------------
 
 If you don't want jQuery and you're using a build tool like browserify or webpack to build your bundle, you must tell it to exclude or ignore the import.
 
@@ -49,5 +50,45 @@ For Webpack, add the `IgnorePlugin` to webpack.config.js
     plugins: [
         new webpack.IgnorePlugin(/^jquery$/)
     ]
+}
+```
+
+With a different DOM library:
+-----------------------------
+Set the `Backbone.$` property to support Ender, Zepto or your favorite DOM library.
+
+To change the DOM library to Zepto with Browserify, first install `aliasify`.
+
+```
+npm install --save aliasify
+```
+
+Add an "aliasify" section to the application's `package.json`:
+
+```
+{
+    "aliasify": {
+        aliases: {
+            "jquery": "zepto"
+        }
+    }
+}
+```
+
+Using WebPack, the [resolve.alias](http://webpack.github.io/docs/configuration.html#resolve-alias) configuration option can be used:
+
+```
+{
+    context: __dirname + "/app",
+    entry: "./entry",
+    output: {
+        path: __dirname + "/dist",
+        filename: "bundle.js"
+    }
+    resolve : {
+    	alias : {
+			"jquery": "zepto"
+		}
+	}
 }
 ```
