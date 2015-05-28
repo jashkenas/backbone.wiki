@@ -67,6 +67,9 @@ Add an "aliasify" section to the application's `package.json`:
 
 ```
 {
+    "browserify" {
+        transform: ["aliasify"]
+    },
     "aliasify": {
         "aliases": {
             "jquery": "zepto"
