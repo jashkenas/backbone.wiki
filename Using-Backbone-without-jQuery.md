@@ -33,3 +33,21 @@ _.each(view.$('.title'), function(el) {
 With a different DOM library:
 -----------------------------
 Set the `Backbone.$` property to support Ender, Zepto or your favorite DOM library.
+
+By default Backbone attempts to load `$` for you. Either off the `window` object if global, through `define` if AMD, and `require` if CommonJS. If you use jQuery in your app this should work seamlessly.
+
+If you don't want jQuery and you're using a build tool like browserify or webpack to build your bundle, you must tell it to exclude or ignore the import.
+
+For browserify, pass the `exclude` option to the command line (or set the argument in your configuration).
+```
+$ browserify app.js --exclude jquery
+```
+
+For Webpack, add the `IgnorePlugin` to webpack.config.js
+```
+{
+    plugins: [
+        new webpack.IgnorePlugin(/^jquery$/)
+    ]
+}
+```
