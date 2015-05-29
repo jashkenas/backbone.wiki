@@ -78,6 +78,21 @@ Add an "aliasify" section to the application's `package.json`:
 }
 ```
 
+... and call the browserify executable with an extra flag:
+
+```
+browserify entry.js --global-transform aliasify -o out.js
+```
+
+... or if your app uses the browserify node API ([example](https://gist.github.com/akre54/d7ebd8893128e4bf9235/ad8f922509cc448ddfcc5bb124f31e55f801331d)):
+
+```js
+browserify(['./index.js'])
+  .transform(aliasify, {global: true})
+  .bundle()
+  .pipe(fs.createWriteStream(__dirname + '/out.js'));
+```
+
 Using WebPack, the [resolve.alias](http://webpack.github.io/docs/configuration.html#resolve-alias) configuration option can be used:
 
 ```
