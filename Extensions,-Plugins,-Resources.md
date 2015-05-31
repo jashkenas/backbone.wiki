@@ -1215,3 +1215,9 @@ Above All - Beamer is an Extension Manager - it's suppose to be the package mana
 * Backbone plugin to detect and listen to media queries.
 * Useful for defining and responding to breakpoints.
 * Source: [[https://github.com/jacobbuck/backbone.mq]]
+
+### BackSupport
+* Backbone support library that provides new `Collection`/`Model`/`Router`/`View` subclasses with enhanced functionality
+* Combine `events`/`defaults` instead of overwriting them when extending a class
+* Easily require attributes/options, bind methods, template a `View`, and more
+* Source: [[https://github.com/machineghost/BackSupport]]
