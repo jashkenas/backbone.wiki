@@ -553,7 +553,7 @@ Resulting HTML string:
 
 In the above example, a `KermitModel` is created and fetched, and then rendered to HTML after its data is loaded. To generate HTML markup, we simply invoke the template function and pass in a data source. The process is pretty straight-forward until we get to that mysterious `toJSON` call. What's that?
 
-In order to render a Backbone Model using a generic template, we must first serialize the model into primitive data. Backbone provides a `toJSON` method on Models and Collections for precicely this reason; `toJSON` will serialize a *plain object* representation of these proprietary data structures.
+In order to render a Backbone Model using a generic template, we must first serialize the model into primitive data. Backbone provides a `toJSON` method on Models and Collections for precisely this reason; `toJSON` will serialize a *plain object* representation of these proprietary data structures.
 
 Let's revise the earlier rendering example to include a parsed template:
 
