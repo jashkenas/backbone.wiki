@@ -475,7 +475,7 @@ var KermitModel = Backbone.Model.extend({
   }
 });
 
-ver KermitView = Backbone.View.extend({
+var KermitView = Backbone.View.extend({
   el: '#kermit-view',
 
   initialize: function() {
