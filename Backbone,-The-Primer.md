@@ -781,7 +781,7 @@ Finally, we need to build instances of our components. We'll construct a collect
 
 ```javascript
 // Create a new list collection, a list view, and then fetch list data:
-var muppetsList = new MuppetsCollection();
+var muppetsList = new MuppetCollection();
 var muppetsView = new MuppetsListView({collection: muppetsList});
 muppetsList.fetch();
 ```
