@@ -44,9 +44,14 @@ For browserify, pass the `exclude` option to the command line (or set the argume
 $ browserify app.js --exclude jquery
 ```
 
-For Webpack, add the `IgnorePlugin` to webpack.config.js
+For Webpack, add the `IgnorePlugin` and turn off Webpack's AMD detection in webpack.config.js with [`imports-loader`](https://github.com/webpack/imports-loader).
 ```
 {
+    module: {
+        loaders: [
+            { test: /backbone\.js$/, loader: 'imports?define=>false' }
+        ]
+    },
     plugins: [
         new webpack.IgnorePlugin(/^jquery$/)
     ]
