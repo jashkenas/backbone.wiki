@@ -504,7 +504,7 @@ Data bind your models and collections to a Backbone.React.Component (a React.Com
 
 ### react-backbone.glue
 
-It allows you:
+Migrate to react views in existing backbone application without pain. It allows you:
 
 - To use React component in place of every Backbone View in your application.
 - To use your existing Backbone Views as subviews in React components.
