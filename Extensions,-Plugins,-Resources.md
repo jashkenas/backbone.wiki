@@ -70,8 +70,15 @@ Model
 
 ### Backbone.NestedTypes
 
-* NestedTypes is the type system for JavaScript, implemented on top of Backbone. It solve common architectural problems of Backbone applications, providing simple yet powerful tools to deal with complex nested data structures.
-* Attribute type annotations, nested models and collections, 'change' event bubbling, one-to-many and many-to-many relations, native properties for models attributes, computed properties, run-time type checks, and more.
+- Complex attribute types
+    - Cross-browser handling of Date.
+    - Nested models and collections.
+    - One-to-many and many-to-many model relationships.
+- Safety
+    - NestedTypes check types on every model update and perform dynamic type casts to ensure that attributes will always hold values of proper type.
+- Performance
+    - Compared to backbonejs, model updates are about 20 times faster in Chrome/nodejs, and 4 times faster in other browsers.
+
 * [[http://volicon.github.io/backbone.nestedTypes/]]
 
 ### Backbone.ModelMorph
@@ -512,6 +519,8 @@ Migrate to react views in existing backbone application without pain. It allows 
 - Update React components on Backbone events.
 
 Thus, no total refactoring of your application is required. You can start writing UI with React instantly, replacing your Backbone Views and templates with React components one by one, while keeping your models.
+
+[[https://github.com/Volicon/react-backbone.glue]]
 
 ### Backbone.ViewOptions
 
