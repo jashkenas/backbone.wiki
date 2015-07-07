@@ -502,6 +502,17 @@ Data bind your models and collections to a Backbone.React.Component (a React.Com
 * Works on the server side by using toString method
 * https://github.com/magalhas/backbone-react-component
 
+### react-backbone.glue
+
+It allows you:
+
+- To use React component in place of every Backbone View in your application.
+- To use your existing Backbone Views as subviews in React components.
+- To use your existing Backbone Models as React component state.
+- Update React components on Backbone events.
+
+Thus, no total refactoring of your application is required. You can start writing UI with React instantly, replacing your Backbone Views and templates with React components one by one, while keeping your models.
+
 ### Backbone.ViewOptions
 
 A mini Backbone.js plugin to declare and set options on views.
