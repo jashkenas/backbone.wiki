@@ -458,7 +458,7 @@ Among the primary responsibility of a view is to render data from its data sourc
 
 However, Backbone does prescribe a workflow for *where* and *when* rendering occurs:
 
-1. A views defines a `render` method. This method generates HTML from its data source, and installs that markup into the view's container element.
+1. A view defines a `render` method. This method generates HTML from its data source, and installs that markup into the view's container element.
 2. A view binds event listeners to its model. Any changes to the model should trigger the view to re-render.
 
 A simple implementation:
