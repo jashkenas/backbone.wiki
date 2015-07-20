@@ -517,7 +517,7 @@ Look familiar? Template rendering on the front-end is very similar to server-sid
 
 There are numerous JavaScript template libraries available. In fact, Underscore has a [built in template renderer](http://underscorejs.org/#template), thus making it omnipresent in all Backbone apps. For this primer, we'll be using the Underscore template renderer.
 
-To implemented a front-end template, we first need to define the raw-text markup. Here's a quick and easy trick for hiding raw template text within HTML documents: include the raw text in a `<script>` tag with a bogus script type. For example:
+To implement a front-end template, we first need to define the raw-text markup. Here's a quick and easy trick for hiding raw template text within HTML documents: include the raw text in a `<script>` tag with a bogus script type. For example:
 
 ```html
 <script type="text/template" id="muppet-item-tmpl">
