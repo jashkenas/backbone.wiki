@@ -1082,6 +1082,12 @@ Make your BackboneJS apps dance with a composite application structure!
 Other
 -----
 
+### Backbone.WS
+
+* [[https://github.com/ydaniv/backbone-ws]]
+* Backbone on native WebSockets.
+* A simple and robust facade for Backbone's Models and Collections for using WebSocket as a transport.
+
 ### Backbone-Polling
 
 * A simple plugin to give poll capabilities to backbone collections and models that uses a refresh rate to actively fetch data and keep the collection or model updated.
