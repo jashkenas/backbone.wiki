@@ -707,6 +707,10 @@ var MuppetsListItemView = Backbone.View.extend({
   tagName: 'li',
   className: 'muppet',
   template: _.template($('#muppet-item-tmpl').html()),
+
+  initialize: function() {
+    this.listenTo(this.model, 'destroy', this.remove)
+  },
   
   render: function() {
     var html = this.template(this.model.toJSON());
