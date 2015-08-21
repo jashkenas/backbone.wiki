@@ -449,6 +449,29 @@ Provides filtering of Backbone collections using facets
 * Sends requests to filltext.com and inserts the results into a backbone collection on every fetch.
 * [[https://github.com/AdamBrodzinski/backbone-fill-collection]]
 
+### Backbone.Select
+
+A set of mixins for Backbone models and collections. Models gain the ability to be selected, and collections handle those selections.
+
+- Collections either allow only a single model to be selected (Backbone.Select.One mixin), or cater for multiple selections (Backbone.Select.Many). 
+- Events communicate selections and deselections to other parts of your application. 
+- In model-sharing mode, models can be part of more than one collection. Backbone.Select will keep selections of shared models in sync and guarantee consistency in even the most complex scenarios.
+
+[Project on Github, documentation](https://github.com/hashchange/backbone.select) | [code example](https://github.com/hashchange/backbone.select#an-introductory-example) | [interactive demo (JSBin)](http://jsbin.com/xosepu/1/edit?js,output)
+
+### Backbone.Cycle
+
+A set of mixins for Backbone models and collections. Adds methods for selecting Backbone models, and for navigating collections. 
+
+- Models gain the ability to be selected, and collections handle those selections. See [Backbone.Select](#backboneselect).
+- Models can be shared across multiple collections, and selections are synced among them.
+- Methods for navigating a collection are also part of the package, such as `model.ahead(3)`, `collection.selectNext()`, `collection.prev()`, `collection.prevNoLoop()`.
+- You can enable predefined, common behaviours, like always selecting the first item in a new collection, or selecting the previous model when a selected model is removed. 
+
+Backbone.Cycle is built on top of [Backbone.Select](#backboneselect) ([see comparison](https://github.com/hashchange/backbone.cycle#backbonecycle-vs-backboneselect)). 
+
+[Project on Github, documentation](https://github.com/hashchange/backbone.cycle) | [code example](https://github.com/hashchange/backbone.cycle#the-gist-of-it) | [interactive demo (JSBin)](http://jsbin.com/johoha/1/edit?js,output)
+
 ### Backbone.SelectableCollection
 * provides a layer on top of a collection that remembers which models are "selected"
 * [[https://github.com/rhysbrettbowen/Backbone.SelectableCollection]]
@@ -717,6 +740,36 @@ A small plugin that adds declarative model and collection event binding to Backb
 
 * [[https://github.com/Codecademy/backbone.declarative]]
 * Tested and passes all Backbone tests.
+
+### Backbone.Declarative.Views
+
+Defines the DOM element of a Backbone view right in the template. Keeps the tag name, class name and other attributes of `el` out of Backbone.View Javascript code. ([Read why.](https://github.com/hashchange/backbone.declarative.views#why-use-it))
+
+Core functionality:
+
+- You can read the markup for the container element of a view directly from its template. 
+- Works entirely behind the scenes. Just load Backbone.Declarative.Views into your project, and start declaring the view attributes in the HTML of your templates.
+- Fully compatible with existing code. Does not interfere with "traditional" ways to define an `el` in Javascript. Does not break existing templates.
+- Works seamlessly with frameworks built on top of Backbone, such as Marionette.
+- Is very fast, thanks to template caching.
+
+Additional benefits:
+
+- Provides a Javascript API for tapping into the template cache. Speeds up view creation, sometimes massively so. 
+- If you tell it which template compiler to use, it will compile the templates for you and cache the compiled version. Makes your app even faster.
+
+[Project on Github, documentation](https://github.com/hashchange/backbone.declarative.views) | [code example](https://github.com/hashchange/backbone.declarative.views#core-functionality) | [interactive demo (JSBin)](http://jsbin.com/laxequ/2/edit?html,js,output)
+
+### Backbone.Marionette.Export
+
+Exposes Backbone model and collection methods to templates.
+
+- Provides a simple, declarative syntax to define which methods of a model, or of a collection, provide their output to templates.
+- Adds hooks for modifying the data before it is handed to a template.
+
+The name of the plugin has turned out to be a bit of a misnomer, though. Backbone.Marionette.Export does not depend on Marionette and is [just as useful](https://github.com/hashchange/backbone.marionette.export#but-i-dont-use-marionette) in projects based on plain Backbone.
+
+[Project on Github, documentation](https://github.com/hashchange/backbone.marionette.export) | [code examples](https://github.com/hashchange/backbone.marionette.export#usage-and-examples) | [interactive demo (JSBin)](http://jsbin.com/hoyome/6/edit?js,output).
 
 ### outback.js
 
