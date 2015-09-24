@@ -22,6 +22,12 @@ The following is a list of companies and projects using Backbone.js in productio
 ![Thw Walnut](http://i.imgur.com/q33aLh9.png)
 
 
+##Help Scout
+* _Link:_ [[https://www.helpscout.net/]]
+* _Description:_ Help Scout is a helpdesk platform designed for teams that insist on delivering delightful, personalized email support at enterprise scale. 
+
+![Help Scout](https://s3.amazonaws.com/f.cl.ly/items/1k2M3S2C3Z3J3U1F3i2o/helpscout.png)
+
 
 ## DDF
 * _Link:_ http://codice.github.io/ddf/
