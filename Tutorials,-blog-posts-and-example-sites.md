@@ -133,6 +133,10 @@ Features of this app are client side data storage (localstorage), form validatio
 ### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
 * Source: [[https://github.com/laurentDezitter/backbone-rss-reader]]
 
+### Backbone Money Management App
+* Source: [[https://github.com/jeka-kiselyov/wallet]]
+* Demo: [[http://wallet.jeka911.com/]]
+
 ## Screencasts And Presentation Videos
 
 * Backbone on Rails Part 1 (paid) - [railscasts.com/episodes/323-backbone-on-rails-part-1](http://railscasts.com/episodes/323-backbone-on-rails-part-1)
