@@ -152,7 +152,7 @@ var MuppetModel = Backbone.Model.extend({
   }
 });
   
-var MuppetCollection = Backbone.Collection.extend({
+var MuppetsCollection = Backbone.Collection.extend({
   url: '/muppets',
   model: MuppetModel
 });
