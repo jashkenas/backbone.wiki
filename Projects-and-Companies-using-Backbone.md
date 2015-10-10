@@ -3,7 +3,7 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## StairArtist<sup>&reg;</sup>
 * _Link:_ [[http://koetter.stairartist.com/designer/c33/stairArtist.html]]
-* _Description:_ StairArtist<sup>&reg;</sup> is a tool that allows users to visualize stair part layouts in staircases.  It is designed for mobile (tablet) or desktop use.  Drag and drop stair parts to create patterns and share via email or social networks.  Different stair companies use it with different themes.  The link above is one example used by a stair company.  StairArtist<sup>&reg;</sup> depends heavily on Backbone.js.
+* _Description:_ StairArtist<sup>&reg;</sup> is a tool that allows users to visualize stair part layouts in staircases.  It is designed for mobile (tablet) or desktop use.  Drag and drop stair parts to create patterns and share via email or social networks.  Different stair companies use it with different themes.  The link above is one example used by a stair company.  StairArtist<sup>&reg;</sup> depends heavily on Backbone.
 
 ![StairArtist](http://www.stairartist.com/images/stairArtistScreenshot.png)
 
