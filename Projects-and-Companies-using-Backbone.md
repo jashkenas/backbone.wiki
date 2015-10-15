@@ -1,13 +1,6 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
 
-## StairArtist<sup>&reg;</sup>
-* _Link:_ [[http://koetter.stairartist.com/designer/c33/stairArtist.html]]
-* _Description:_ StairArtist<sup>&reg;</sup> is a tool that allows users to visualize stair part layouts in staircases.  It is designed for mobile (tablet) or desktop use.  Drag and drop stair parts to create patterns and share via email or social networks.  Different stair companies use it with different themes.  The link above is one instance currently in use by a stair company.  StairArtist<sup>&reg;</sup> makes extensive use of Backbone.
-
-![StairArtist](http://www.stairartist.com/images/stairArtistScreenshot.png)
-
-
 ##The Walnut
 * _Link:_ [[https://thewalnut.io/]]
 * _Description:_ Walnut is where you can bring algorithms and data to life. A place for creating virtual environments and programs to visually experiment with your algorithms, making the cognitive process faster, more efficient and powerful. 
