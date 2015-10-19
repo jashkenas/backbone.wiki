@@ -1136,3 +1136,8 @@ offline webApp for text editing.
 * _Link:_ [[http://m.gigzmanagement.com]]
 * _Description:_ A backbone application with a single router for fast filtering and search of acts for wedding bands and DJs
 ![Gigzmanagement screenshot](http://res.cloudinary.com/northstar/image/upload/v1427384967/gigz-screenshot_ta9uej.jpg)
+
+## Housing 
+* _Link:_ [[https://housing.com]]
+* _Description:_ Search Property in Inda's first Map Based Real Estate Portal. Browse houses & flats for sale or rent & find real estate agents in your area #Housing.com
+![Housing screenshot](http://i.imgur.com/WRIoenj.jpg)
