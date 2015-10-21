@@ -1141,3 +1141,17 @@ offline webApp for text editing.
 * _Link:_ [[https://housing.com]]
 * _Description:_ Search Property in Inda's first Map Based Real Estate Portal. Browse houses & flats for sale or rent & find real estate agents in your area #Housing.com
 ![Housing screenshot](http://i.imgur.com/WRIoenj.jpg)
+
+##Dreamirl
+* _Link:_ [[http://dreamirl.com/]]
+* _Description:_ Dreamirl is an experimental online gaming platform.
+* _Other Technologies Used:_
+   * Javascript
+   * Node
+   * MongoDB
+   * Backbone
+   * Bootstrap
+   * Socket.io
+   * DreamEngine
+
+![Dreamirl](http://dreamirl.com/presskit/images/plateforme_profile_FR.png)
