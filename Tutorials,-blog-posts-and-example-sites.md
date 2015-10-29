@@ -10,6 +10,10 @@
 * TodoMVC app: [[http://todomvc.com/examples/backbone/]]
 * TodoMVC app source: [[https://github.com/tastejs/todomvc/tree/gh-pages/examples/backbone]]
 
+### Backbone.js Money Management App
+* Source: [[https://github.com/jeka-kiselyov/dimeshift]]
+* Demo: [[http://dimeshift.com/]]
+
 ### Strut - An ImpressJS GUI by Matt Crinklaw
 * Demo: [[http://tantaman.github.com/Strut/dist/index.html]]
 * Source: [[https://github.com/tantaman/Strut]]
@@ -132,10 +136,6 @@ Features of this app are client side data storage (localstorage), form validatio
 
 ### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
 * Source: [[https://github.com/laurentDezitter/backbone-rss-reader]]
-
-### Backbone Money Management App
-* Source: [[https://github.com/jeka-kiselyov/wallet]]
-* Demo: [[http://wallet.jeka911.com/]]
 
 ## Screencasts And Presentation Videos
 
