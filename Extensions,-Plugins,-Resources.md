@@ -79,7 +79,7 @@ Model
 - Performance
     - Compared to backbonejs, model updates are about 20 times faster in Chrome/nodejs, and 4 times faster in other browsers.
 
-* [[http://volicon.github.io/backbone.nestedTypes/]]
+* [[https://github.com/Volicon/NestedTypes]]
 
 ### Backbone.ModelMorph
 
