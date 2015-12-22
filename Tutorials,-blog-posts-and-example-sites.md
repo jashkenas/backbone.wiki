@@ -211,6 +211,9 @@ Features of this app are client side data storage (localstorage), form validatio
 * [A faster start with Backbone.js](http://thinkingonthinking.com/fast-start-with-backbonejs/)
 * How to avoid jQuery spaghetti inside your Backbone views [jifeon.blogspot.com](http://jifeon.blogspot.com/2015/02/how-to-refactor-spaghetti.html)
 
+## BackboneJS Courses
+
+<a href="http://javascripttrainingcourses.com/JS/BackboneJS-Training" title="Backbone.js Course">Backbone.js Course</a>
 ## In other languages
 
 ### Spanish
