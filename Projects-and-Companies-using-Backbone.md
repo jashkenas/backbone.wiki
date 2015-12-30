@@ -1155,3 +1155,8 @@ offline webApp for text editing.
    * DreamEngine
 
 ![Dreamirl](http://dreamirl.com/presskit/images/plateforme_profile_FR.png)
+
+##Buckets
+* _Link:_ [[https://www.buckets.co/]]
+* _Description:_ Buckets is a simple & intuitive task organization, cloud-based app that allows professionals & non-professionals alike to collaborate. Feature rich kanban board based system.
+![Buckets](https://www.dropbox.com/s/445pomxaa8l2iqx/Captura%20de%20pantalla%202015-12-30%2016.41.16.png?dl=1)
