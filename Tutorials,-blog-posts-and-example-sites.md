@@ -208,6 +208,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)
 * Integrating Backbone with Laravel PHP framework [maxoffsky blog](http://maxoffsky.com/maxoffsky-blog/building-restful-api-in-laravel-part-3-integration-with-backbonejs/)
 * Structuring your web apps via Backbone.JS [hegdeashwin-Backbone.github.com](https://github.com/hegdeashwin/Backbone)
+* Learning Backbone Marionette [hegdeashwin-Backbone.Marionette.github.com](https://github.com/hegdeashwin/learning-backbone-marionette)
 * [A faster start with Backbone.js](http://thinkingonthinking.com/fast-start-with-backbonejs/)
 * How to avoid jQuery spaghetti inside your Backbone views [jifeon.blogspot.com](http://jifeon.blogspot.com/2015/02/how-to-refactor-spaghetti.html)
 
