@@ -158,6 +158,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * [Instant Backbone.js Application Development](http://www.packtpub.com/backbonejs-application-development/book) by Thomas Hunter II
 * [Backbone.js Testing](http://www.packtpub.com/backbonejs-testing/book) by Ryan Roemer
 * [Full Stack Web Development with Backbone.js](http://pipefishbook.com) by Patrick Mulder
+* [Backbone.js Essentials](https://www.packtpub.com/web-development/backbonejs-essentials/?utm_source=GC-github.com&utm_medium=pod&utm_campaign=1784394793) by Jeremy Walker
 
 ## Tutorials and Blog Posts
 * Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)
@@ -211,6 +212,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * Learning Backbone Marionette [hegdeashwin-Backbone.Marionette.github.com](https://github.com/hegdeashwin/learning-backbone-marionette)
 * [A faster start with Backbone.js](http://thinkingonthinking.com/fast-start-with-backbonejs/)
 * How to avoid jQuery spaghetti inside your Backbone views [jifeon.blogspot.com](http://jifeon.blogspot.com/2015/02/how-to-refactor-spaghetti.html)
+* [Learning Backbone.js Testing](https://www.packtpub.com/web-development/learning-backbonejs-testing-video/?utm_source=GC-github.com&utm_medium=pod&utm_campaign=178528553X) by Jonathan Freeman (An interactive guide to perform automated testing on Backbone.js applications with the help of a real-world example)
 
 ## BackboneJS Courses
 
