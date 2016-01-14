@@ -163,7 +163,7 @@ In the above example, `MuppetsCollection` will load data from the `"/muppets"` l
 To load our collection of Muppet models, we build a collection instance and then call `fetch`:
 
 ```javascript
-var muppets = new MuppetCollection();
+var muppets = new MuppetsCollection();
 
 muppets.fetch().then(function() {
   console.log(muppets.length); // >> length: 1
