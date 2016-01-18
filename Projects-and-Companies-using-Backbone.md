@@ -9,6 +9,7 @@ The following is a list of companies and projects using Backbone.js in productio
    * AWS
    * Java
 
+![Live Wallpaper for Android](https://s3.eu-central-1.amazonaws.com/creaitivityltd/Live+Wallpaper+for+Android.png)
 
 ##The Walnut
 * _Link:_ [[https://thewalnut.io/]]
