@@ -68,16 +68,9 @@ Model
 * Allows you to get and set your attributes on a model using a jQuery like api
 * [[https://github.com/rhysbrettbowen/Backbone.ModelAttrs]]
 
-### Backbone.NestedTypes
+### NestedTypes
 
-- Complex attribute types
-    - Cross-browser handling of Date.
-    - Nested models and collections.
-    - One-to-many and many-to-many model relationships.
-- Safety
-    - NestedTypes check types on every model update and perform dynamic type casts to ensure that attributes will always hold values of proper type.
-- Performance
-    - Compared to backbonejs, model updates are about 20 times faster in Chrome/nodejs, and 4 times faster in other browsers.
+NestedTypes is the high-performance post-backbone model framework: 10x more performance, type safety, aggregation and relations out of the box. Mostly backward compatible with Backbone 1.2 API and can be used as drop-in backbone replacement with moderate source code refactoring.
 
 * [[https://github.com/Volicon/NestedTypes]]
 
