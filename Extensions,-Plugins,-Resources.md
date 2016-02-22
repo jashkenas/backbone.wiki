@@ -36,9 +36,9 @@ Backbone fork with 100% optional dependencies, speed improvements and other enha
 
 ### NestedTypes
 
-High-performance post-backbone models: 10x faster updates, type safety, aggregation and relations out of the box. 
+High-performance post-backbone models: [10x more performance](http://slides.com/vladbalin/performance#/), type safety, aggregation and relations right out of box.
 
-This is the fork of Backbone 1.2 with independent models and collections implementation optimized for modern JIT. Mostly backward compatible with Backbone 1.2 API and can be used as drop-in backbone replacement with moderate source code refactoring. Passes modified backbone 1.2 unit test.
+Backbone 1.2 fork with independent models and collections implementation.
 
 * [[https://github.com/Volicon/NestedTypes]]
 
