@@ -34,6 +34,14 @@ A faster and leaner Backbone for your HTML5 apps. [[http://exosjs.com]]
 
 Backbone fork with 100% optional dependencies, speed improvements and other enhancements.
 
+### NestedTypes
+
+High-performance post-backbone models: 10x faster updates, type safety, aggregation and relations out of the box. 
+
+This is the fork of Backbone 1.2 with independent models and collections implementation optimized for modern JIT. Mostly backward compatible with Backbone 1.2 API and can be used as drop-in backbone replacement with moderate source code refactoring. Passes modified backbone 1.2 unit test.
+
+* [[https://github.com/Volicon/NestedTypes]]
+
 ### Backbone Game Engine
 
 An elementary HTML5 Canvas game engine built on Backbone. [[http://martindrapeau.github.io/backbone-game-engine]]
@@ -67,12 +75,6 @@ Model
 
 * Allows you to get and set your attributes on a model using a jQuery like api
 * [[https://github.com/rhysbrettbowen/Backbone.ModelAttrs]]
-
-### NestedTypes
-
-NestedTypes is the high-performance post-backbone model framework: 10x more performance, type safety, aggregation and relations out of the box. Mostly backward compatible with Backbone 1.2 API and can be used as drop-in backbone replacement with moderate source code refactoring.
-
-* [[https://github.com/Volicon/NestedTypes]]
 
 ### Backbone.ModelMorph
 
