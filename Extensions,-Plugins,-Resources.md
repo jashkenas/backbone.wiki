@@ -36,11 +36,9 @@ Backbone fork with 100% optional dependencies, speed improvements and other enha
 
 ### NestedTypes
 
-High-performance post-backbone models: [10x more performance](http://slides.com/vladbalin/performance#/), type safety, aggregation and relations right out of box.
+High-performance post-backbone models: [10x more performance](http://slides.com/vladbalin/performance#/), type safety, aggregation and relations right out of box. [[https://github.com/Volicon/NestedTypes]]
 
 Backbone 1.2 fork with independent models and collections implementation.
-
-* [[https://github.com/Volicon/NestedTypes]]
 
 ### Backbone Game Engine
 
