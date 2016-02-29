@@ -159,6 +159,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * [Backbone.js Testing](http://www.packtpub.com/backbonejs-testing/book) by Ryan Roemer
 * [Full Stack Web Development with Backbone.js](http://pipefishbook.com) by Patrick Mulder
 * [Backbone.js Essentials](https://www.packtpub.com/web-development/backbonejs-essentials/?utm_source=GC-github.com&utm_medium=pod&utm_campaign=1784394793) by Jeremy Walker
+* [Mastering Backbone.js](https://www.packtpub.com/web-development/mastering-backbonejs/?utm_source=&utm_medium=pod&utm_campaign=1783288493) by Abiee Echamea
 
 ## Tutorials and Blog Posts
 * Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)
