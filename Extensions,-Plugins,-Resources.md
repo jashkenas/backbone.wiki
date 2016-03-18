@@ -1014,6 +1014,11 @@ Backbone.Modal.js removes boilerplate code and adds default behaviors and intera
 * Homepage: [[http://awkward.github.io/backbone.modal/]]
 * Source: [[https://github.com/awkward/backbone.modal]]
 
+### Swipe-to-delete
+Implement the "swipe to delete" UI-pattern in the Marionette framework.
+ 
+https://github.com/gaer87/swipe-to-delete
+
 Routing
 -------
 
