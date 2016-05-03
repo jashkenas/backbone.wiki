@@ -74,7 +74,7 @@
 
 ### Backbone Infinite Scroll by Tomas Randus
 * Demo: [[http://demoinfinite.appspot.com/]]
-* Source: [[https://github.com/dizzyn/backbone-infinite-scroll]]
+* Source: ~~[[https://github.com/dizzyn/backbone-infinite-scroll]]~~
 
 ### Backbone Gallery by Addy Osmani
 * ~~Tutorial: [[http://addyosmani.com/blog/building-spas-jquerys-best-friends/]]~~
