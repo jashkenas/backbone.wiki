@@ -344,6 +344,11 @@ as reloading on recreation with the same local storage key.
 * Dropbox Datastore API adapter for Backbone
 * [[https://github.com/dmytroyarmak/Backbone.dropboxDatastore]]
 
+### Backbone Storage Sync
+* Replacement Backbone sync method to sync to any [`Storage`](https://developer.mozilla.org/en-US/docs/Web/API/Storage) interface.
+* Allows syncing models and collections to `localStorage` and `sessionStorage`.
+* [[https://github.com/jacobbuck/backbone.storagesync]]
+
 Relations
 ---------
 
