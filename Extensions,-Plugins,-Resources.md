@@ -1057,6 +1057,9 @@ State-Based Routing/Control Manager for Backbone
 ### Backbone Router Title Helper
 * [[https://github.com/pwhisenhunt/Backbonejs-Router-Title-Helper]] - Allows easy updates of the document title of your application based on your applications current route.
 
+### Backbone Query String Model
+* [[https://github.com/involve-it/backbone-query-string-model]] - Extended Backbone.Model for two-way binding to browser url query string parameters. Useful when you want to add/change/remove url query string parameters in a backbone model way or get model 'change:' event triggered on query string change.
+
 Frameworks
 ----------
 
