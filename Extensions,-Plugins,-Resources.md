@@ -1138,6 +1138,11 @@ Make your BackboneJS apps dance with a composite application structure!
 * [[https://github.com/hegdeashwin/Boneloop]]
 * Boneloop is an open source enterprise edition of Nebula based upon Backbone + Marionette - A scalable and composite application architecture for Backbone.js. Boneloop provides a client-[server]-side stack for building enterprise grade HTML5/Marionette applications. It could be used with any server side like Node.js, Ruby, PHP, JEE, Spring etc. By default it's server side environment comes with Node.js - Loopback (StrongLoop) stack.
 
+### ngBackbone
+* [[https://github.com/dsheiko/ng-backbone]] 
+* ngBackbone is a Backbone extension that unlocks Angular-like programming experience. It consists of a few modules that introduce 2-way binding, testable views, nested views, asynchronous form validators and other features. The sources are written in TypeScript and strictly typed. The project is provided with online book [ngBackbone.Book](https://www.gitbook.com/book/dsheiko/ng-backbone/)
+
+
 Other
 -----
 
