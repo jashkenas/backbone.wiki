@@ -1,5 +1,22 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+
+##WordsKeeper
+* _Link:_ [[https://words-keeper.com/]]
+* _Description:_ WordsKeeper is a web application for foreign language learners. It lets users learn any language, build own vocabulary, keep words, phrases, notes and more... in one place. Available on any device. Built using Backbone.js.
+* _Other Technologies Used:_
+   * Java
+   * Google App Engine
+   * jQuery
+   * Handlebars
+   * LESS
+   * Grunt
+
+* Author:
+   * Nikolai Kislitsin (https://github.com/nkislitsin)
+
+![WordsKeeper](https://words-keeper.com/site/img/screenshots/main.png)
+
 ##Music Player for Reddit
 * _Link:_ [[https://reddit.musicplayer.io]]
 * _Description:_ A free and open-source music player for Reddit
