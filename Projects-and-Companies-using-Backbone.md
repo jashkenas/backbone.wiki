@@ -6,7 +6,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * Author:
    * Lee Le (http://www.lee-le.com)
 
-![Userback](www.userback.io/img/backbone_screenshot.png)
+![Userback](https://www.userback.io/img/backbone_screenshot.png)
 
 ##WordsKeeper
 * _Link:_ [[https://words-keeper.com/]]
