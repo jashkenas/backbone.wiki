@@ -1225,7 +1225,7 @@ offline webApp for text editing.
 
 ## htmlpack
 * _Company:_ [htmlpack](https://htmlpack.com/)
-* _Dashboard:_ [SPHERE.IO](https://users.htmlpack.com/)
+* _Dashboard:_ [Project Manager](https://users.htmlpack.com/)
 * _Description:_ The dashboard is a web-app project manager (Persian) created by using Backbone as the client-side framework and Express as the server-side framework. 
 * _Other Technologies Used:_
    * Javascript
