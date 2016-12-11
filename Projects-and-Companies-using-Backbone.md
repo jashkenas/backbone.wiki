@@ -1222,3 +1222,15 @@ offline webApp for text editing.
 * _Link:_ [[https://www.buckets.co/]]
 * _Description:_ Buckets is a simple & intuitive task organization, cloud-based app that allows professionals & non-professionals alike to collaborate. Feature rich kanban board based system.
 ![Buckets](https://www.dropbox.com/s/445pomxaa8l2iqx/Captura%20de%20pantalla%202015-12-30%2016.41.16.png?dl=1)
+
+## htmlpack
+* _Company:_ [htmlpack](https://htmlpack.com/)
+* _Dashboard:_ [SPHERE.IO](https://users.htmlpack.com/)
+* _Description:_ The dashboard is a web-app project manager (Persian) created by using Backbone as the client-side framework and Express as the server-side framework. 
+* _Other Technologies Used:_
+   * Javascript
+   * Node
+   * MySQL
+   * Gulp
+   * Stylus
+   * Pug
