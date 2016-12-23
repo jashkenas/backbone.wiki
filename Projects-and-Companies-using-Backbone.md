@@ -1,5 +1,23 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+
+##Tickaroo
+* _Link:_ [[https://www.tickaroo.com/]]
+* _Description:_ [Tickaroo](https://www.tickaroo.com) levels the playing field in LIVE casting. Create your livecast in mere seconds, and share it with fans all over the world. We used Backbone.js in a [isomorphic environment](http://artsy.github.io/blog/2013/11/30/rendering-on-the-server-and-client-in-node-dot-js/), it helped us to achieve fast loading times and reuse views and models on the client side.
+* _Other Technologies Used:_
+   * Coffeescript, Javascript
+   * NodeJS
+   * Backbone
+   * Pug
+   * PureCSS
+   * SASS
+   * Webpack
+   * Mocha 
+   * And more!
+
+![Tickaroo](http://www.tickaroo.com/static-assets/screenshot-ticker.png)
+
+
 ##教會好 HelloChurch
 * _Link:_ [[https://hellochurch.org/]]
 * _Description:_ 教會好 HelloChurch lets your christian church to create rich content website easy.  It will help your church to proclaim the good news. 教會好 HelloChurch app is written in a full MVC framework built on top of Backbone. 
