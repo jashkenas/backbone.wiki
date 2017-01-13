@@ -1256,5 +1256,5 @@ offline webApp for text editing.
 ## Siahgum Shargh
 * _Company:_ [Siahgum Shargh](https://siahgumeshargh.com/)
 * _Description:_ The IT team of the Siahgum Co. 
-([تولید کننده (https://siahgumeshargh.com)[ایزوگام)
+(تولید کننده [ایزوگام](https://siahgumeshargh.com))
 decided to use Backbone after trying different/many frameworks for developing our User Interfaces. We have found Backbone to be an amazing framework that doesn't restrict you to use a specific pattern. It's fast, scaleable and customizable.
