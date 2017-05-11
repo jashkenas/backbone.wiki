@@ -454,7 +454,7 @@ Also note, the above examples leverage Backbone's `initialize` method. `initiali
 
 ### Rendering a View
 
-Among the primary responsibility of a view is to render data from its data source into its bound DOM element. Backbone is notoriously unopinionated about this task (for better or worse), and provides no fixtures for translating a data source into display-ready HTML. That's for us to define.
+Among the primary responsibilities of a view is to render data from its data source into its bound DOM element. Backbone is notoriously unopinionated about this task (for better or worse), and provides no fixtures for translating a data source into display-ready HTML. That's for us to define.
 
 However, Backbone does prescribe a workflow for *where* and *when* rendering occurs:
 
