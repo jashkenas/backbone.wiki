@@ -1258,3 +1258,14 @@ offline webApp for text editing.
 * _Description:_ The IT team of the Siahgum Co. 
 (تولید کننده [ایزوگام](https://siahgumeshargh.com))
 decided to use Backbone after trying different/many frameworks for developing our User Interfaces. We have found Backbone to be an amazing framework that doesn't restrict you to use a specific pattern. It's fast, scaleable and customizable.
+
+##VoiceThread
+* _Link:_ [[https://www.voicethread.com]]
+* _Description:_ Asynchronous discussion, meeting and presentation platform.
+* _Github:_ [[https://github.com/VoiceThread]]
+* _Other Technologies Used:_
+   * Marionette
+   * Node
+   * PHP
+   * Python
+   * ActionScript
