@@ -43,7 +43,8 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ![陳達牧師與師母](https://hellochurch.org/Demo/image/demo_01.png)
 
-![示範](https://hellochurch.org/Demo/image/demo_02.png)
+![示範 - 主日學](https://hellochurch.org/Demo/image/demo_02.png)
+![示範 - 信息](https://hellochurch.org/Demo/image/demo_03.png)
 
 ##Userback
 * _Link:_ [[https://www.userback.io/]]
