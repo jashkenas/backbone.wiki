@@ -33,13 +33,13 @@ The following is a list of companies and projects using Backbone.js in productio
 * _Description:_ 教會好 HelloChurch lets your christian church to create rich content website easy.  It will help your church to proclaim the good news. 教會好 HelloChurch app is written in a full MVC framework built on top of Backbone. 
 * Author:
    * Andy Chang, Michael Chang and Jonathan Chang (https://hellochurch.org/)
+   * 教會好 HelloChurch homepage 
 
-教會好 HelloChurch homepage
 ![教會好 HelloChurch](https://hellochurch.org/Demo/image/demo.png)
 
 支持網頁 website created by hellochurch.org
-+ 陳達牧師與師母 SERVE GOD, LOVE PEOPLE
-+ 示範 神是愛
++ 陳達牧師與師母 SERVE GOD, LOVE PEOPLE (https://hellochurch.org/ttchen)
++ 示範 神是愛 (https://hellochurch.org/Demo)
 
 ![陳達牧師與師母](https://hellochurch.org/Demo/image/demo_01.png)
 
