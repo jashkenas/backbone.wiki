@@ -34,7 +34,7 @@ The following is a list of companies and projects using Backbone.js in productio
 * Author:
    * Andy Chang, Michael Chang and Jonathan Chang (https://hellochurch.org/)
 
-![教會好 HelloChurch](https://hellochurch.org/image/demo.png)
+![教會好 HelloChurch](https://hellochurch.org)
 
 ##Userback
 * _Link:_ [[https://www.userback.io/]]
