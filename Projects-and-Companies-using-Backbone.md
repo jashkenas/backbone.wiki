@@ -2,9 +2,11 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ##Casefriend | Casefriend System
 * _Link:_ [[https://app.casefriend.com]]
-* _Description: Application to manage law cases with a easy to use friendly interface. 
+* _Description_: Application to manage law cases with a easy to use friendly interface. 
 * _Other Technologies Used:_
    * Codeigniter
+
+![Casefriend](https://app.casefriend.com/images/cf_logo_2.png)
 
 ##UVdesk | Helpdesk System
 * _Link:_ [[https://www.uvdesk.com/en]]
