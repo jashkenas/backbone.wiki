@@ -1,5 +1,11 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]]. 
 
+##Casefriend | Casefriend System
+* _Link:_ [[https://app.casefriend.com]]
+* _Description: Application to manage law cases with a easy to use friendly interface. 
+* _Other Technologies Used:_
+   * Codeigniter
+
 ##UVdesk | Helpdesk System
 * _Link:_ [[https://www.uvdesk.com/en]]
 * _Description:_ [UVdesk](https://www.uvdesk.com/en) UVdesk is a SaaS-Based Helpdesk which offers Powerful Ticketing System, Integration with Social Media Apps, Integration with several famous Marketplaces and eCommerce sites to fetch the required details to the tickets from those websites for validation purpose.
