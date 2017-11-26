@@ -1310,3 +1310,15 @@ decided to use Backbone after trying different/many frameworks for developing ou
    * PHP
    * Python
    * ActionScript
+
+## Tipe
+* _Link:_ [[https://tipe.io]]
+* _Description:_ Next Generation API-first CMS. Create your content with powerful editing tools and access it from anywhere with a GraphQL or REST API. Stop letting your CMS decide how you build your apps.
+* _Github:_ [[https://github.com/tipeio]]
+* _Other Technologies Used:_
+   * Vue
+   * React
+   * Angular
+   * Node
+   * Serverless
+   * AWS
