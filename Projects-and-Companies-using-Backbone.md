@@ -1322,3 +1322,5 @@ decided to use Backbone after trying different/many frameworks for developing ou
    * Node
    * Serverless
    * AWS
+
+![Tipe](https://user-images.githubusercontent.com/1016365/30999155-30430eb8-a488-11e7-850e-a7c38dad77c1.png)
