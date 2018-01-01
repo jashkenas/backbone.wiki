@@ -60,11 +60,11 @@ The following is a list of companies and projects using Backbone.js in productio
 
 支持網頁 website created by hellochurch.org
 + 陳達牧師與師母 SERVE GOD, LOVE PEOPLE (https://hellochurch.org/ttchen)
-+ 示範 神是愛 (https://hellochurch.org/cccnj)
++ 我的教會(新泽西主恩堂) (https://hellochurch.org/cccnj)
 
 ![陳達牧師與師母](https://hellochurch.org/cccnj/image/demo_01.png)
-![示範_主日學](https://hellochurch.org/cccnj/image/demo_02.png)
-![示範_信息](https://hellochurch.org/cccnj/image/demo_03.png)
+![我的教會_主日學](https://hellochurch.org/cccnj/image/demo_02.png)
+![我的教會_信息](https://hellochurch.org/cccnj/image/demo_03.png)
 
 
 ## Userback
