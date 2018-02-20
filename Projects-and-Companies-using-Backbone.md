@@ -1,5 +1,8 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js. For tutorials and demos, please visit [[Tutorials, blog posts and example sites]].
 
+https://github.com/jashkenas/backbone/wiki/Projects-and-Companies-using-Backbone/
+
+
 ## Saiku Analytics
 * _Link_: [Saiku Analytics](https://github.com/OSBI/saiku)
 * _Company:_ [Meteorite.bi](http://meteorite.bi/)
@@ -20,6 +23,18 @@ The following is a list of companies and projects using Backbone.js in productio
    * Codeigniter
 
 ![Casefriend](https://app.casefriend.com/images/cf_logo_2.png)
+
+## Pledge to Protest: Social Networks
+* _Link_: [Pledge to Protest](https://www.pledgetoprotest.com/)
+* _Maker:_ [Spencer Dailey](https://twitter.com/spencerdailey)
+* _Description:_ How would you protest a large social network all your friends are using? It's not as hard as it may seem: build your action plan to boost your privacy and reduce time-wasting.
+
+* _Other Technologies Used:_
+  * CoffeeScript
+  * [Mustache](https://github.com/janl/mustache.js)
+  * jQuery 
+  * Underscore.js
+  * [Async](https://github.com/caolan/async/)
 
 ## UVdesk | Helpdesk System
 * _Link:_ [[https://www.uvdesk.com/en]]
