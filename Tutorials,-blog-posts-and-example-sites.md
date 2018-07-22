@@ -172,10 +172,10 @@ Features of this app are client side data storage (localstorage), form validatio
 * How to Share Backbone.js models with Node.js – [amir.unoc.net](http://amir.unoc.net/how-to-share-backbonejs-models-with-nodejs)
 * Introducing the Backbone Store – [elfsternberg.com](http://www.elfsternberg.com/2011/08/08/backbone-store-version-20-regular-edition/) ([Coffeescript version](http://www.elfsternberg.com/2011/08/22/backbone-store-version-20-backbonejs-coffeescript-haml-stylus-edition/)) ([Demo](http://elfsternberg.com/projects/backbone_store/))
 * ~~Backbone.js demo app with Sinatra backend – [ryandotsmith.heroku.com](http://ryandotsmith.heroku.com/2010/10/a-backbone-js-demo-app-sinatra-backend.html)~~
-* LiquidMedia - An Intro to Backbone.js –  
+* ~~LiquidMedia - An Intro to Backbone.js –  
 [part1](http://liquidmedia.ca/blog/2011/01/backbone-js-part-1/), 
 [part 2](http://liquidmedia.ca/blog/2011/01/an-intro-to-backbone-js-part-2-controllers-and-views/),
-[part 3](http://liquidmedia.ca/blog/2011/02/backbone-js-part-3/)
+[part 3](http://liquidmedia.ca/blog/2011/02/backbone-js-part-3/)~~
 * ~~Backbone-CouchDB - Give your CouchApp some Backbone – [janmonschke.posterous.com](http://janmonschke.posterous.com/backbone-couchdb-give-your-couchapp-some-back)~~
 * ~~One of These Days Blog - Backbone.js – [oneofthesedaysblog.com](http://www.oneofthesedaysblog.com/backbone-js/)~~
 * Backbone.js and Django – [joshbohde.com](http://joshbohde.com/2010/11/25/backbonejs-and-django/)
