@@ -101,12 +101,6 @@ A plugin to make Backbone keep track of nested attributes.
 
 * [[http://afeld.github.com/backbone-nested/]]
 
-### backbone-nestify
-
-Nest Models and Collections within Models and Collections. 
-
-* [[http://revelytix.github.io/backbone-nestify/]]
-
 ### Backbone.Linear
 
 Easiest way to work with your Backbone.Model nested array-object attributes. 
