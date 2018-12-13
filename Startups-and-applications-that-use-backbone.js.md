@@ -11,3 +11,4 @@
 * [Echoes Media Center](http://echotu.be) - Echoes is the "Pinterest" of youtube's videos. It aims to bring a better, common media player UI & UX for listening & watching youtube videos.
 * [Littleboat](http://www.littleboat.co) - Discover and share fascinating content for your kids.
 * [Prey](http://www.preyproject.com) - Protect your devices from theft.
+* [Blitz tactics](https://blitztactics.com) - Fast-paced chess puzzles
