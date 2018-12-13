@@ -45,7 +45,7 @@ $ browserify app.js --exclude jquery
 ```
 
 For Webpack, add the `IgnorePlugin` and turn off Webpack's AMD detection in webpack.config.js with [`imports-loader`](https://github.com/webpack/imports-loader).
-```
+```javascript
 {
     module: {
         loaders: [
@@ -70,7 +70,7 @@ npm install --save aliasify
 
 Add an "aliasify" section to the application's `package.json`:
 
-```
+```javascript
 {
     "browserify" {
         "transform": ["aliasify"]
@@ -91,7 +91,7 @@ browserify entry.js --global-transform aliasify -o out.js
 
 ... or if your app uses the browserify node API ([example](https://gist.github.com/akre54/d7ebd8893128e4bf9235/ad8f922509cc448ddfcc5bb124f31e55f801331d)):
 
-```js
+```javascript
 browserify(['./index.js'])
   .transform(aliasify, {global: true})
   .bundle()
@@ -100,18 +100,18 @@ browserify(['./index.js'])
 
 Using WebPack, the [resolve.alias](http://webpack.github.io/docs/configuration.html#resolve-alias) configuration option can be used:
 
-```
+```javascript
 {
     context: __dirname + "/app",
     entry: "./entry",
     output: {
         path: __dirname + "/dist",
         filename: "bundle.js"
-    }
+    },
     resolve: {
-    	alias: {
-			"jquery": "zepto"
-		}
-	}
+        alias: {
+            "jquery": "zepto"
+        }
+    }
 }
 ```
