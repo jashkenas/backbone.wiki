@@ -48,8 +48,13 @@ For Webpack, add the `IgnorePlugin` and turn off Webpack's AMD detection in webp
 ```javascript
 {
     module: {
-        loaders: [
-            { test: /backbone\.js$/, loader: 'imports?define=>false' }
+        rules: [
+            {
+                test: /backbone\.js$/,
+                use: {
+                    loader: 'imports-loader?define=>false'
+                }
+            }
         ]
     },
     plugins: [
