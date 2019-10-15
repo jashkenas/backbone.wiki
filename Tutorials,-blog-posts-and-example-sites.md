@@ -18,7 +18,7 @@
 * Source: [[https://github.com/tantaman/Strut]]
 
 ### Ostio — open-source forum for GitHub projects
-* Demo: [[http://ost.io]]
+* ~~Demo: [[http://ost.io]]~~
 * Source: [[https://github.com/paulmillr/ostio]]
 
 ### Employee Directory App by Christophe Coenraets
