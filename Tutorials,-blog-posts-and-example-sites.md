@@ -48,7 +48,7 @@
 * Source: [[https://github.com/jamesyu/CloudEdit]]
 
 ### Bookmarkly by Dan Grossman
-* Demo: [[http://bookmarkly.com/]]
+* ~~Demo: [[http://bookmarkly.com/]]~~
 * Source: [[https://github.com/dangrossman/Bookmarkly]]
 
 ### ScrumBoard application by Fatih Erikli
