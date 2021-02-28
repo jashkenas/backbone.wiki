@@ -13,7 +13,9 @@ https://github.com/jashkenas/backbone/wiki/Projects-and-Companies-using-Backbone
   * Underscore.js
   * And more!
 
-![Saiku Analytics](https://github.com/leaflot/public/blob/main/LeafLot.PNG)
+![LeafLot](https://github.com/leaflot/public/blob/main/LeafLot.PNG)
+
+
 
 ## Saiku Analytics
 * _Link_: [Saiku Analytics](https://github.com/OSBI/saiku)
