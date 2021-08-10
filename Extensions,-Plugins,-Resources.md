@@ -28,12 +28,6 @@ A jQuery alternative for mobile apps [[http://zeptojs.com]]
 A tiny drop-in replacement for jQuery to allow Backbone to work while relying on only native DOM APIs.
 [[https://github.com/inkling/backbone.native]]
 
-### Exoskeleton
-
-A faster and leaner Backbone for your HTML5 apps. [[http://exosjs.com]]
-
-Backbone fork with 100% optional dependencies, speed improvements and other enhancements.
-
 ### NestedTypes
 
 High-performance post-backbone models: [10x more speed](http://slides.com/vladbalin/performance#/), type safety, aggregation and relations right out of box. [[https://github.com/Volicon/NestedTypes]]
