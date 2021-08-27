@@ -1114,7 +1114,6 @@ Other
 * [[https://github.com/kendagriff/backbone.analytics]]
 
 ### Backbone-Callbacks: Node.js style callbacks for asynchronous methods
-* Homepage: [[http://lorenwest.github.com/backbone-callbacks]]
 * Github: [[https://github.com/lorenwest/backbone-callbacks]]
 * Works in the browser and in node.js (commonJS)
 
