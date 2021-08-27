@@ -117,9 +117,6 @@ Features of this app are client side data storage (localstorage), form validatio
 * Source: [[https://github.com/trivektor/Backbone-Hangman]]
 * Tutorial: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
 
-### rhetoricus.com
-* ~~Source: [[https://github.com/damienklinnert/rhetoricus]]~~
-
 ### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
 * Source: [[https://github.com/laurentDezitter/backbone-rss-reader]]
 
@@ -129,10 +126,8 @@ Features of this app are client side data storage (localstorage), form validatio
 * Backbone on Rails Part 2 (paid) - [railscasts.com/episodes/325-backbone-on-rails-part-2](http://railscasts.com/episodes/325-backbone-on-rails-part-2)
 * Hands On Backbone.js (paid) - [http://pragprog.com/screencasts/v-dback/hands-on-backbone-js](http://pragprog.com/screencasts/v-dback/hands-on-backbone-js)
 * BackboneRails.com - Building real apps in depth. Advanced material. (free + paid) - [http://www.backbonerails.com](http://www.backbonerails.com)
-* ~~Tekpub - Plugging into MarionetteJS. (free + paid) - [http://tekpub.com/products/backbone](http://tekpub.com/products/backbone)~~
 * Advanced Backbone Patterns and Techniques. (paid) - [http://tutsplus.com/course/advanced-backbone-patterns-and-techniques/](http://tutsplus.com/course/advanced-backbone-patterns-and-techniques/)
 * Backbone.js Fundamentals (paid) - [http://pluralsight.com/training/Courses/TableOfContents/backbone-fundamentals](http://pluralsight.com/training/Courses/TableOfContents/backbone-fundamentals)
-* ~~Backbone.js Basics (paid) - [https://peepcode.com/products/backbone-js](https://peepcode.com/products/backbone-js)~~
 * Atlanta JavaScript Meetup, October 2012 (two speakers. first on Backbone, second on Backbone+Marionette)[http://www.youtube.com/watch?v=HDZqmGwROG0](http://www.youtube.com/watch?v=HDZqmGwROG0)
 
 
@@ -178,9 +173,6 @@ Features of this app are client side data storage (localstorage), form validatio
 * How to avoid jQuery spaghetti inside your Backbone views [jifeon.blogspot.com](http://jifeon.blogspot.com/2015/02/how-to-refactor-spaghetti.html)
 * [Learning Backbone.js Testing](https://www.packtpub.com/web-development/learning-backbonejs-testing-video/?utm_source=GC-github.com&utm_medium=pod&utm_campaign=178528553X) by Jonathan Freeman (An interactive guide to perform automated testing on Backbone.js applications with the help of a real-world example)
 
-## BackboneJS Courses
-
-<a href="http://javascripttrainingcourses.com/JS/BackboneJS-Training" title="Backbone.js Course">Backbone.js Course</a>
 ## In other languages
 
 ### Spanish
@@ -231,3 +223,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * ~~Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)~~
 * Memory free Backbone.Router [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/memory-free-backbone-router.html)
 * Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
+*  [[https://github.com/damienklinnert/rhetoricus]]
+* ~~Tekpub - Plugging into MarionetteJS. (free + paid) - [http://tekpub.com/products/backbone](http://tekpub.com/products/backbone)~~
+* ~~Backbone.js Basics (paid) - [https://peepcode.com/products/backbone-js](https://peepcode.com/products/backbone-js)~~
+* <a href="http://javascripttrainingcourses.com/JS/BackboneJS-Training" title="Backbone.js Course">Backbone.js Course</a>
