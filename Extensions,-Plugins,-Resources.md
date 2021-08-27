@@ -1047,7 +1047,7 @@ Make your BackboneJS apps dance with a composite application structure!
 
 ### Singool.js
 
-* [http://fahad19.github.com/singool/](http://fahad19.github.com/singool/) - lightweight framework on top of Backbone for developing single-page web applications.
+* [[https://github.com/fahad19/singool/]] - lightweight framework on top of Backbone for developing single-page web applications.
 
 ### Backbone-Traversal
 * [[https://github.com/dgreisen/Backbone-Traversal]]
