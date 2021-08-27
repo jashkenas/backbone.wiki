@@ -700,12 +700,6 @@ A little plugin for use in leanback apps, where someone is sat on the couch usin
 * Extensible to capture other key events
 * [[http://tomphilip.me/index.php/backbone-on-the-couch/]]
 
-### ProxyDollar
-
-Plugin that proxies jQuery/Zepto/$ functions for Backbone Views.
-
-* [https://github.com/h4rry/backbone-proxyDollar](https://github.com/h4rry/backbone-proxyDollar)
-
 ### Backbone.declarative
 
 A small plugin that adds declarative model and collection event binding to Backbone Views.
