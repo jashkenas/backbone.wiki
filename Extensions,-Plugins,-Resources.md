@@ -93,7 +93,7 @@ Improved support for models with nested attributes. Get and set attributes and l
 
 A plugin to make Backbone keep track of nested attributes.
 
-* [[http://afeld.github.com/backbone-nested/]]
+* [[https://github.com/afeld/backbone-nested/]]
 
 ### Backbone.Linear
 
