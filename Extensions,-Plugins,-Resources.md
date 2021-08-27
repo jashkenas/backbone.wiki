@@ -836,17 +836,6 @@ Declare a chain of callbacks for a particular event declaration in the View
 * Rails-inspired view helpers
 * [[https://github.com/malroc/backbone-component]]
 
-### kettle.js
-
-A rapid, bottom-up approach to developing Backbone views:
-
-* Efficient and automatic view rendering. No need for a render method, views will automatically render based on the events you define.
-* Custom two-way data binding. Easily tie a DOM element to a model attribute.
-* Automatic sub-view management. Automatically handle add, remove, reset and sort events on a collection.
-* The bottom-up, element-first approach greatly simplifies the design of most views
-
-Documentation and Examples : [http://smelnikov.github.io/kettle/](http://smelnikov.github.io/kettle/)
-
 ### backbone-dom-view
 
 View class that allows selectors to be bound to helper methods using a shorthand notation that supports binding model fields, view events and collection views with subviews. It has RequireJS support, tests, examples and documentation.
