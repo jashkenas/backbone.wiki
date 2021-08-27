@@ -201,10 +201,6 @@ Pretty much just a collection and model id reference. Simple, but useful.
 * One Collection, different model objects, mapped easy via configuration
 * [[https://github.com/asciidisco/Backbone.Chosen]]
 
-### Backbone fetch cache
-* Cache calls to `fetch` in memory and localStorage. Handy when you don't control the cache headers on the API you're calling.
-* [[https://github.com/mrappleton/backbone-fetch-cache]]
-
 ### Backbone.UniqueModel
 
 * Ensures unique model instances inside a Backbone app. Can optionally sync models across windows using localStorage.
