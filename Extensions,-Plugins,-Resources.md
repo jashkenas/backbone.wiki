@@ -780,7 +780,7 @@ Anyone who is looking to build a SPA, should have a hard look into StackView, wi
 
 ### Backbone.ViewDSL
 
-[[http://andreypopp.github.com/backbone.viewdsl/]] or install via bower `bower install backbone.viewdsl`
+[[https://github.com/andreypopp/backbone.viewdsl/]] or install via bower `bower install backbone.viewdsl`
 
 Backbone.ViewDSL is a tiny library which provides a DSL for defining Backbone.View hierarchies. If you are tired of manually composing views in your Backbone application and want to get rid of all accompanying boilerplate then this library could help a bit.
 
