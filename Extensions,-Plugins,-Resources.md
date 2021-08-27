@@ -947,8 +947,7 @@ That's an extendable grid system (jqGrid like) developed on Backbone, Twitter Bo
 * Documentation && Examples: [[http://direct-fuel-injection.github.com/bbGrid]]
 
 ### Vienna IKS Editables
-* Homepage: [[http://wiki.iks-project.eu/index.php/VIE]]
-* Annotated Source: [[http://bergie.github.com/VIE/]]
+* Annotated Source: [[http://github.com/bergie/VIE/]]
 
 ### Backbone.Aura
 Backbone.Aura is a decoupled, event-driven architecture on top of Backbone.js for developing widget-based applications
