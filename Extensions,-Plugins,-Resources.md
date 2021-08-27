@@ -1126,9 +1126,6 @@ Other
 ### Cleaning Up And Preventing Memory Leaks With Your Views
 * [[http://lostechies.com/derickbailey/2011/09/15/zombies-run-managing-page-transitions-in-backbone-apps/]]
 
-### Backbone (adapted for MooTools)
-* [[https://github.com/jeromegn/backbone-mootools]]
-
 ### Backbone-Factory
 * Easily create Backbone models in unit tests.
 * [[https://github.com/SupportBee/Backbone-Factory]]
