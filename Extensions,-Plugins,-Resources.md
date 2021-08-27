@@ -951,7 +951,6 @@ That's an extendable grid system (jqGrid like) developed on Backbone, Twitter Bo
 
 ### Backbone.Aura
 Backbone.Aura is a decoupled, event-driven architecture on top of Backbone.js for developing widget-based applications
-* Homepage: [[http://addyosmani.github.com/aura/]]
 * Source: [[https://github.com/addyosmani/aura]]
 
 ### Backbone Package Template
