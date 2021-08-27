@@ -308,12 +308,6 @@ as reloading on recreation with the same local storage key.
 * Can combine data from multiple sources at fetch time.
 * [[https://github.com/nicoburns/Backbone.Flexisync]]
 
-### Backbone-mongodb
-* Provides models that support MongoDB Extended JSON format.
-* Overrides Backbone.parse and Backbone.sync.
-* Can be easily used with [[http://mongolab.com]].
-* [[http://github.com/dealancer/backbone-mongodb]]
-
 ### Backbone-Windows Azure Mobile Services
 * Overrides Backbone.sync to allow fetching and saving to Windows Azure Mobile Services
 * Supports [queries](https://github.com/MSOpenTech/backbone-azure-mobile-services#querying) that are supported by Windows Azure Mobile Services. 
