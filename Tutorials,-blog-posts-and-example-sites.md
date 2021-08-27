@@ -183,9 +183,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * Cascading Select Boxes with Backbone.js: A Step-by-Step Tutorial - [shinetech.com](http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js)
 * Building a shared calendar with Backbone.js and FullCalendar: A step-by-step tutorial - [shinetech.com](http://blog.shinetech.com/2011/08/05/building-a-shared-calendar-with-backbone-js-and-fullcalendar-a-step-by-step-tutorial/)
 * How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
-* Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
 * Master Space and Time With JavaScript, Book 3: Backbone - <http://www.noelrappin.com/mstwjs>
-* Memory free Backbone.Router [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/memory-free-backbone-router.html)
 * Integrating Backbone with Laravel PHP framework [maxoffsky blog](http://maxoffsky.com/maxoffsky-blog/building-restful-api-in-laravel-part-3-integration-with-backbonejs/)
 * Structuring your web apps via Backbone.JS [hegdeashwin-Backbone.github.com](https://github.com/hegdeashwin/Backbone)
 * Learning Backbone Marionette [hegdeashwin-Backbone.Marionette.github.com](https://github.com/hegdeashwin/learning-backbone-marionette)
@@ -244,3 +242,5 @@ Features of this app are client side data storage (localstorage), form validatio
 * ~~Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)~~
 * ~~Backbone.js Tips and Tricks - [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/backbonejs-tips-tricks.html)~~
 * ~~Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)~~
+* Memory free Backbone.Router [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/memory-free-backbone-router.html)
+* Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
