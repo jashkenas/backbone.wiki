@@ -2,7 +2,6 @@
 
 ### Todo App
 * Backbone-Components explained step by step by Todo Example: [[http://adrianmejia.com/blog/2012/09/11/backbone-dot-js-for-absolute-beginners-getting-started/]]
-* Story of the demo (not a tutorial): [[http://jgn.heroku.com/2010/10/25/creating-localtodoscom----a-short-story/]] 
 * Demo: [[http://localtodos.com/]]
 * Source: [[https://github.com/jeromegn/backbone.localstorage]]
 * CoffeeScript version (+annotated): [[https://github.com/JasonGiedymin/backbone-todojs-coffeescript]]
@@ -14,7 +13,7 @@
 * Demo: [[http://dimeshift.com/]]
 
 ### Strut - An ImpressJS GUI by Matt Crinklaw
-* Demo: [[http://tantaman.github.com/Strut/dist/index.html]]
+* Demo: [[http://strut.io/dist/index.html]]
 * Source: [[https://github.com/tantaman/Strut]]
 
 ### Ostio — open-source forum for GitHub projects
