@@ -161,42 +161,23 @@ Features of this app are client side data storage (localstorage), form validatio
 * [Mastering Backbone.js](https://www.packtpub.com/web-development/mastering-backbonejs/?utm_source=&utm_medium=pod&utm_campaign=1783288493) by Abiee Echamea
 
 ## Tutorials and Blog Posts
-* ~~Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)~~
 * Part 1: Backbone.js + Require.js – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/12/part-1-backbone-js-require-js)
 * Part 2: Backbone.js + Require.js, Further Modularization and Just in Time Dependency Loading – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2012/01/part-2-backbone-js-require-js-further-modularization-and-just-in-time-dep)
 * Backbone.js and socket.io – [developer.teradata.com](http://developer.teradata.com/blog/jasonstrimpel/2011/11/backbone-js-and-socket-io)
 * Organizing Your Backbone.js Application With Modules – [weblog.bocoup.com](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules)
 * Backbone and jquery mobile – [bennolan.com](http://bennolan.com/2010/11/23/backbone-and-jquery-mobile.html)
 * Testing Backbone Apps with Jasmine and Sinon – [tinnedfruit.com](http://tinnedfruit.com/2011/03/03/testing-backbone-apps-with-jasmine-sinon.html)
-* ~~Reusing Backbone.js Models on the server with Node.js and Socket.io to Build Real-time Apps – [andyet.net](http://andyet.net/blog/2011/feb/15/re-using-backbonejs-models-on-the-server-with-node/)~~
 * How to Share Backbone.js models with Node.js – [amir.unoc.net](http://amir.unoc.net/how-to-share-backbonejs-models-with-nodejs)
 * Introducing the Backbone Store – [elfsternberg.com](http://www.elfsternberg.com/2011/08/08/backbone-store-version-20-regular-edition/) ([Coffeescript version](http://www.elfsternberg.com/2011/08/22/backbone-store-version-20-backbonejs-coffeescript-haml-stylus-edition/)) ([Demo](http://elfsternberg.com/projects/backbone_store/))
-* ~~Backbone.js demo app with Sinatra backend – [ryandotsmith.heroku.com](http://ryandotsmith.heroku.com/2010/10/a-backbone-js-demo-app-sinatra-backend.html)~~
-* ~~LiquidMedia - An Intro to Backbone.js –  
-[part1](http://liquidmedia.ca/blog/2011/01/backbone-js-part-1/), 
-[part 2](http://liquidmedia.ca/blog/2011/01/an-intro-to-backbone-js-part-2-controllers-and-views/),
-[part 3](http://liquidmedia.ca/blog/2011/02/backbone-js-part-3/)~~
-* ~~Backbone-CouchDB - Give your CouchApp some Backbone – [janmonschke.posterous.com](http://janmonschke.posterous.com/backbone-couchdb-give-your-couchapp-some-back)~~
-* ~~One of These Days Blog - Backbone.js – [oneofthesedaysblog.com](http://www.oneofthesedaysblog.com/backbone-js/)~~
-* Backbone.js and Django – [joshbohde.com](http://joshbohde.com/2010/11/25/backbonejs-and-django/)
-* ~~The Meta Cloud - Backbone.js Tutorial – [plexical.com](http://www.plexical.com/blog/2010/11/18/backbone-js-tutorial/)~~
-* ~~Moved to Backbone.js and JQuery Templates – [akshay.cc](http://www.akshay.cc/2010/10/moved-to-backbonejs-and-jquery.html)~~
 * Building a Single-Page App with Backbone.js, Underscore.js and JQuery – [andyet.net](http://blog.andyet.com/2010/10/29/building-a-single-page-app-with-backbonejs-undersc/)
-* ~~eCloudEdit - Erlang, WebMachine and Backbone.js – [part 1](http://blog.erlware.org/2011/02/08/ecloudedit-erlang-webmachine-and-backbone-js/), [part 2](http://blog.erlware.org/2011/02/12/ecloudedit-part-2-couchdb/)~~
 * Restful Ajax Web App Basics – [thomasdavis.github.com](http://thomasdavis.github.com/tutorial/making-a-restful-ajax-app.html)
 * Backbone.js Tutorial – by noob for noobs - [thomasdavis.github.com](http://thomasdavis.github.com/2011/02/01/backbone-introduction.html)
-* ~~Simple Javascript Inheritance with Backbone.js - [blog.usefunnel.com](http://blog.usefunnel.com/2011/03/js-inheritance-with-backbone/)~~
-* ~~Slideshow: Backbone.js Intro [backbone-dot-js-intro.heroku.com](http://backbone-dot-js-intro.heroku.com/)~~
-* ~~Autocomplete jQuery Plugin using Backbone: [planbox.com](http://www.planbox.com/blog/news/updates/jquery-autocomplete-plugin-for-backbone-js.html)~~
-* ~~Backbone.js + jQuery = Best OO Friends Example: [coldfusioning.com](http://www.coldfusioning.com/index.cfm/2011/1/18/Backbonejs--jQuery--Best-OO-Friends-Example)~~
-* ~~Backbone, API and Events for Models [decipherinc.com](http://www.decipherinc.com/n/blog/development-and-engineering-team/2011/04/backbone-api-and-events-models)~~
 * Getting Started with Backbone.js [net.tutsplus.com](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
 * Intro to Backbone.js talk from 6/9/11 DCRUG: [YouTube video](http://www.youtube.com/watch?v=VPfMZg-t6ho#t=8m41s) (~30 minutes, starts at 8m41s), [slides](http://files.meetup.com/1397868/intro_to_backbone.pdf) (PDF)
 * Hello Backbone.js: [arturadib.com](http://arturadib.com/hello-backbonejs/)
 * Hello Backbone.js in CoffeeScript: [hello-backbonejs](http://jasongiedymin.github.com/hello-backbonejs/)
 * Backbone.js and dependent selects: [railsindirection.blogspot.com](http://railsindirection.blogspot.com/2011/08/backbonejs-and-dependent-selects.html)
 * Backbone.js todo's example. This one combines backbone with jquery, handlebars, jammit and rails 3.[rx/backbone-todos](http://github.com/rx/backbone-todos) 
-* ~~Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)~~
 * The [[backbone.js] tag](http://stackoverflow.com/questions/tagged/backbone.js) on Stack Overflow
 * Backbone and MVC - [image gallery tutorial](http://blog.paracode.com/2011/08/23/image-gallery-with-backbone/) - [further discussion](http://blog.paracode.com/2011/08/28/backbone-image-gallery---diving-in/) - [CoffeeScript's Fat Arrow & Backbone](http://blog.paracode.com/2011/08/28/coffeescript-fat-arrows/)
 * Cascading Select Boxes with Backbone.js: A Step-by-Step Tutorial - [shinetech.com](http://blog.shinetech.com/2011/07/25/cascading-select-boxes-with-backbone-js)
@@ -204,9 +185,7 @@ Features of this app are client side data storage (localstorage), form validatio
 * How to switch views with Backbone.js – [blog.viison.com](http://blog.viison.com/post/11097185009/how-to-switch-views-using-backbonejs)
 * Backbone.js Screencast - Introduction and Views - [joeybeninghove.com](http://joeybeninghove.com/2011/08/16/backbone-screencast-introduction-views)
 * Master Space and Time With JavaScript, Book 3: Backbone - <http://www.noelrappin.com/mstwjs>
-* ~~Backbone.js Tips and Tricks - [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/backbonejs-tips-tricks.html)~~
 * Memory free Backbone.Router [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/memory-free-backbone-router.html)
-* ~~Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)~~
 * Integrating Backbone with Laravel PHP framework [maxoffsky blog](http://maxoffsky.com/maxoffsky-blog/building-restful-api-in-laravel-part-3-integration-with-backbonejs/)
 * Structuring your web apps via Backbone.JS [hegdeashwin-Backbone.github.com](https://github.com/hegdeashwin/Backbone)
 * Learning Backbone Marionette [hegdeashwin-Backbone.Marionette.github.com](https://github.com/hegdeashwin/learning-backbone-marionette)
@@ -241,3 +220,27 @@ Features of this app are client side data storage (localstorage), form validatio
 ### Swedish
 
 * [Backbone tutorial](http://github.com/callistaenterprise/cadec-2014-backbone)
+
+## Dead Links
+
+* ~~Tutorials for absolute beginners - [backbonetutorials.com](http://backbonetutorials.com)~~
+* ~~Reusing Backbone.js Models on the server with Node.js and Socket.io to Build Real-time Apps – [andyet.net](http://andyet.net/blog/2011/feb/15/re-using-backbonejs-models-on-the-server-with-node/)~~
+* ~~Backbone.js demo app with Sinatra backend – [ryandotsmith.heroku.com](http://ryandotsmith.heroku.com/2010/10/a-backbone-js-demo-app-sinatra-backend.html)~~
+* ~~LiquidMedia - An Intro to Backbone.js –  
+[part1](http://liquidmedia.ca/blog/2011/01/backbone-js-part-1/), 
+[part 2](http://liquidmedia.ca/blog/2011/01/an-intro-to-backbone-js-part-2-controllers-and-views/),
+[part 3](http://liquidmedia.ca/blog/2011/02/backbone-js-part-3/)~~
+* ~~Backbone-CouchDB - Give your CouchApp some Backbone – [janmonschke.posterous.com](http://janmonschke.posterous.com/backbone-couchdb-give-your-couchapp-some-back)~~
+* ~~One of These Days Blog - Backbone.js – [oneofthesedaysblog.com](http://www.oneofthesedaysblog.com/backbone-js/)~~
+* Backbone.js and Django – [joshbohde.com](http://joshbohde.com/2010/11/25/backbonejs-and-django/)
+* ~~The Meta Cloud - Backbone.js Tutorial – [plexical.com](http://www.plexical.com/blog/2010/11/18/backbone-js-tutorial/)~~
+* ~~Moved to Backbone.js and JQuery Templates – [akshay.cc](http://www.akshay.cc/2010/10/moved-to-backbonejs-and-jquery.html)~~
+* ~~eCloudEdit - Erlang, WebMachine and Backbone.js – [part 1](http://blog.erlware.org/2011/02/08/ecloudedit-erlang-webmachine-and-backbone-js/), [part 2](http://blog.erlware.org/2011/02/12/ecloudedit-part-2-couchdb/)~~
+* ~~Simple Javascript Inheritance with Backbone.js - [blog.usefunnel.com](http://blog.usefunnel.com/2011/03/js-inheritance-with-backbone/)~~
+* ~~Slideshow: Backbone.js Intro [backbone-dot-js-intro.heroku.com](http://backbone-dot-js-intro.heroku.com/)~~
+* ~~Autocomplete jQuery Plugin using Backbone: [planbox.com](http://www.planbox.com/blog/news/updates/jquery-autocomplete-plugin-for-backbone-js.html)~~
+* ~~Backbone.js + jQuery = Best OO Friends Example: [coldfusioning.com](http://www.coldfusioning.com/index.cfm/2011/1/18/Backbonejs--jQuery--Best-OO-Friends-Example)~~
+* ~~Backbone, API and Events for Models [decipherinc.com](http://www.decipherinc.com/n/blog/development-and-engineering-team/2011/04/backbone-api-and-events-models)~~
+* ~~Knockout.js vs. Backbone.js [ifandelse.com](http://ifandelse.com/?p=61)~~
+* ~~Backbone.js Tips and Tricks - [jules.boussekeyt.org](http://jules.boussekeyt.org/2012/backbonejs-tips-tricks.html)~~
+* ~~Model is stateful [smagch.github.com](http://smagch.github.com/posts/2012-11-20-model-is-stateful.html)~~
