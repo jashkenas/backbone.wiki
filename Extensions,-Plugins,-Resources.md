@@ -160,7 +160,7 @@ Simple helpers to configure your models from one configuration object.
 * Standalone validator
 * Easy to attach validation to views
 * Extendable built-in validators
-* [Example](http://jsfiddle.net/fantactuka/6zh5y/): Model validation (with nested attributes) & data binding using [Backbone.Validator](https://github.com/fantactuka/backbone-validator) + [Backbone.Stickit](https://github.com/nytimes/backbone.stickit) + [Backbone.Ext](https://github.com/fantactuka/backbone-ext)
+* [Example](http://jsfiddle.net/fantactuka/6zh5y/): Model validation (with nested attributes) & data binding using [Backbone.Validator](https://github.com/fantactuka/backbone-validator) + [Backbone.Stickit](https://github.com/nytimes/backbone.stickit)
 * [[https://github.com/fantactuka/backbone-validator]]
 
 ### backbone-check
@@ -887,11 +887,6 @@ Mixin pattern implementation for Backbone
 
 ### Builder (DOM Builder for Backbone Views)
 * Source: [[https://github.com/creationix/dombuilder]]
-
-### Backbone.Ext
-* `Backbone.*.super`, `Backbone.*.create` — useful shortcuts for class/instances
-* `Backbone.Helpers.flatten`, `Backbone.Helpers.unflatten` to work with nested objects (mostly for model nested attributes)
-* Source: [[https://github.com/fantactuka/backbone-ext]]
 
 ### Barman
 * A small inheritance/mixins library that can be used to replace `Backbone.*.extend` adding support for traits.
