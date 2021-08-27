@@ -17,7 +17,6 @@
 * Source: [[https://github.com/tantaman/Strut]]
 
 ### Ostio — open-source forum for GitHub projects
-* ~~Demo: [[http://ost.io]]~~
 * Source: [[https://github.com/paulmillr/ostio]]
 
 ### Employee Directory App by Christophe Coenraets
@@ -27,7 +26,6 @@
 * Source: [[https://github.com/ccoenraets/backbone-directory]]
 
 ### Employee Directory App with Node JS, MongoDB - Serves web, mobile or iPhone versions based on user-agent
-* ~~Demo:  [[http://nodebackbone-vinkaga.dotcloud.com/]]~~
 * Source: [[https://github.com/vinkaga/node-backbone]]
 
 ### Backbone Contact Manager by Dmytro Yarmak
@@ -43,21 +41,17 @@
 ### CloudEdit by James Yu
 * Tutorial: [Part 1](http://www.jamesyu.org/2011/01/27/cloudedit-a-backbone-js-tutorial-by-example/), 
 [Part 2](http://www.jamesyu.org/2011/02/09/backbone.js-tutorial-with-rails-part-2/), [Part 3](http://jamesyu.org/2012/05/20/converting-cloudedit-from-backbone-to-parse/)
-* ~~Demo: [[http://cloudedit.jamesyu.org/]]~~
 * Source: [[https://github.com/jamesyu/CloudEdit]]
 
 ### Bookmarkly by Dan Grossman
-* ~~Demo: [[http://bookmarkly.com/]]~~
 * Source: [[https://github.com/dangrossman/Bookmarkly]]
 
 ### ScrumBoard application by Fatih Erikli
-* ~~Demo: [[http://scrumboard.herokuapp.com]]~~
 * Source: [[https://github.com/fatiherikli/scrumboard]]
 
 ### Wine Cellar App by Christophe Coenraets
 * Tutorial: [Part 1: Getting Started](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-1-getting-started/), 
 [Part 2: CRUD](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-2-crud/), [Part 3: Deep Linking and Application States](http://coenraets.org/blog/2011/12/backbone-js-wine-cellar-tutorial-part-3-deep-linking-and-application-states/) 
-* ~~Demo: [[http://www.coenraets.org/backbone-cellar/part3/]]~~
 * Source: [[https://github.com/ccoenraets/backbone-cellar]]
 
 ### Backbone Mobile Example by Ben Nolan
@@ -75,8 +69,6 @@
 * Source: ~~[[https://github.com/dizzyn/backbone-infinite-scroll]]~~
 
 ### Backbone Gallery by Addy Osmani
-* ~~Tutorial: [[http://addyosmani.com/blog/building-spas-jquerys-best-friends/]]~~
-* ~~Demo: [[http://addyosmani.com/resources/backbonegallery/index.php]]~~
 * Source: [[https://github.com/addyosmani/backbonejs-gallery]]
 
 ### Facebook NewsFeed App by Serdar Yildirim
@@ -91,14 +83,12 @@
 * Source: [[https://github.com/datapimp/backbone-express-mongoose-socketio]]
 
 ### Brunch Colors
-* ~~Demo: [[http://brunch-colors.com/]]~~
 * Source: [[https://github.com/janmonschke/Brunch-colors/tree/master/_attachments/brunch/src/app]]
 
 ### Grizzly - a Google wave clone using only backbone.js and couchdb.
 * Source: [[https://github.com/pyronicide/backbone.couchdb.js/tree/master/examples/grizzly]]
 
 ### Bomberman - a multiplayer bomberman clone using backbone.js, node.js, socket.io, sass, canvas
-* ~~Demo: [[http://bit.ly/html5bomb]]~~
 * Source: [[https://github.com/cri5ti/html5-bomberman]]
 
 ### Very simple backbone site example
@@ -124,12 +114,10 @@ Features of this app are client side data storage (localstorage), form validatio
  * Sample : <http://smagch.github.com/backbone-examples/filter/#comment/create_ts>
 
 ### Backbone Hangman
-* ~~Demo: [[http://backbone-hangman.heroku.com/]]~~
 * Source: [[https://github.com/trivektor/Backbone-Hangman]]
 * Tutorial: [[http://trivektor.wordpress.com/2012/01/15/redo-the-classic-hangman-game-with-a-new-approach-backbone-js/]]
 
 ### rhetoricus.com
-* ~~Demo: [[http://rhetoricus.com]]~~
 * ~~Source: [[https://github.com/damienklinnert/rhetoricus]]~~
 
 ### Simple RSS Reader - BackboneJs, LocalStorage, RequireJS, Bootstrap, YQL
