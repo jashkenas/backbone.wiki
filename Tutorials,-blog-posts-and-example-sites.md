@@ -229,17 +229,6 @@ Features of this app are client side data storage (localstorage), form validatio
 * Написание сложных интерфейсов с Backbone.js [habrahabr.ru](http://habrahabr.ru/blogs/javascript/118782/)
 * Как избегать лапши из jQuery внутри представлений Backbone.js [habrahabr.ru](http://habrahabr.ru/post/249373/)
 
-### French
-
-* [MON 1ER TUTO BACKBONE.JS (AVEC ZEPTO)](http://k33g.github.com/2011/07/19/BACKBONE.html) & [Backbone.js, on continue](http://k33g.github.com/2011/07/30/BACKBONE.html)
-* "BackBone par le bon bout" :
-    * [Partie I : Backbone.Model + Backbone.Collection](http://k33g.github.com/2011/08/08/BB-1-MODELS-COLLECTIONS.html)
-    * [Partie II : Backbone.sync](http://k33g.github.com/2011/08/10/BB-2-MODELS-COLLECTIONS-BB-SYNC.html)
-    * [Partie III : Backbone.View](http://k33g.github.com/2011/08/14/BB-3-VIEWS.html)
-    * [Partie IV : Backbone.Router](http://k33g.github.com/2011/08/20/BB-4-ROUTER.html)
-* ~~[Organiser son code Backbone JS en modules](http://www.atinux.fr/2011/12/10/organiser-son-code-backbone-js-en-modules/)~~
-    * ~~[Démonstration](http://www.atinux.fr/demos/personnages/)~~
-
 ### Japanese
 
 * [Backbone.js Advent Calendar 2011](http://qiita.com/advent-calendar/2011/backbone)
